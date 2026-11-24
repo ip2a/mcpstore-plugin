@@ -1,15 +1,15 @@
 {
   "spec_version": 1,
-  "generated_at": "2026-10-27T10:27:04+00:00",
+  "generated_at": "2026-11-24T08:09:38+00:00",
   "plugins": [
     {
       "id": "claude",
       "label": "Claude Code",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 1,
       "description": null,
       "download": "dist/claude.zip",
-      "digest": "dd1dba79f2db493c12eee5e4b2f78e1bf9384d17c0f8853cf5ecfe3c62e53284",
+      "digest": "afcceba069aa32a858a57049e13c2f4146c0efa689e3786b9b9bb59bcad84edd",
       "discover": {
         "config_paths": [
           "~/.claude.json"
