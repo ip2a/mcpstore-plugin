@@ -1,15 +1,14 @@
 {
-  "spec_version": 1,
-  "generated_at": "2026-11-24T08:09:38+00:00",
+  "spec_version": 2,
   "plugins": [
     {
       "id": "claude",
       "label": "Claude Code",
       "plugin_version": "1.0.1",
-      "spec_version": 1,
+      "spec_version": 2,
       "description": null,
       "download": "dist/claude.zip",
-      "digest": "afcceba069aa32a858a57049e13c2f4146c0efa689e3786b9b9bb59bcad84edd",
+      "digest": "68940f19f5b140b98418d22ff35a1e22a7c05124d0f5a0b36e2d9058cfbbdbc1",
       "discover": {
         "config_paths": [
           "~/.claude.json"
@@ -26,10 +25,10 @@
       "id": "codex",
       "label": "Codex",
       "plugin_version": "1.0.0",
-      "spec_version": 1,
+      "spec_version": 2,
       "description": null,
       "download": "dist/codex.zip",
-      "digest": "c994aa5a50edfe55ff7cebffd7094379399d0bfb0dcf79324131968c69aea65d",
+      "digest": "1707eba61728c566c2434dc6b7108bdabde35409e53b8c1693fdd188dec7f9a7",
       "discover": {
         "config_paths": [
           "~/.codex/config.toml"
@@ -46,10 +45,10 @@
       "id": "cursor",
       "label": "Cursor",
       "plugin_version": "1.0.0",
-      "spec_version": 1,
+      "spec_version": 2,
       "description": null,
       "download": "dist/cursor.zip",
-      "digest": "d3eb6d47c1b93a78ec21a923cd5da8023886210ba2531254fd76455781139253",
+      "digest": "f3375adc4fbf6900a131e1bf99ebc440c2d949c4626a8031be83cd675e4be2ba",
       "discover": {
         "config_paths": [
           "~/.cursor/mcp.json"
@@ -63,13 +62,55 @@
       }
     },
     {
+      "id": "droid",
+      "label": "Droid",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Factory Droid CLI. User-wide MCP servers live in ~/.factory/mcp.json under mcpServers, typed stdio/http/sse like Claude Code (docs.factory.ai/cli/configuration/mcp, verified against magpie v0.1.4757 internal/library/targets.go).",
+      "download": "dist/droid.zip",
+      "digest": "93e3eaa6c0e2034ad7834d37b3cc8885f8dd24a782628e94beecbe8c58f9a2c9",
+      "discover": {
+        "config_paths": [
+          "~/.factory/mcp.json"
+        ],
+        "config_dirs": [
+          "~/.factory"
+        ],
+        "cli_commands": [
+          "droid"
+        ]
+      }
+    },
+    {
+      "id": "kimi",
+      "label": "Kimi Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Kimi Code CLI (Moonshot AI). MCP servers are the mcp.json in its folder — ~/.kimi-code for the 2.x TypeScript CLI, ~/.kimi for the legacy Python kimi-cli — read alike by both: a url entry carries transport http/sse, a command entry needs none (verified against magpie v0.1.4757 internal/library/targets.go, internal/agent/kimi.go).",
+      "download": "dist/kimi.zip",
+      "digest": "4ccebad5c5a1822a8798699edffd8cb31f54489ca9fac23badd17a8246c4123b",
+      "discover": {
+        "config_paths": [
+          "~/.kimi-code/mcp.json",
+          "~/.kimi/mcp.json"
+        ],
+        "config_dirs": [
+          "~/.kimi-code",
+          "~/.kimi"
+        ],
+        "cli_commands": [
+          "kimi"
+        ]
+      }
+    },
+    {
       "id": "omp",
       "label": "Oh My Pi",
       "plugin_version": "1.0.0",
-      "spec_version": 1,
+      "spec_version": 2,
       "description": "Oh My Pi coding agent (@oh-my-pi/pi-coding-agent)",
       "download": "dist/omp.zip",
-      "digest": "ef020c31f417846b3758eeeaa829a34f60ceb4c24a0243d70994d6b5bc4877e3",
+      "digest": "447d05a89fdd49d3f2b2d06fe505aca4a75daf9daf4b7a429d7d115270bc45f2",
       "discover": {
         "config_paths": [
           "~/.omp/agent/mcp.json"
@@ -87,10 +128,10 @@
       "id": "opencode",
       "label": "OpenCode",
       "plugin_version": "1.0.0",
-      "spec_version": 1,
+      "spec_version": 2,
       "description": null,
       "download": "dist/opencode.zip",
-      "digest": "02accd1f6bbd36a7cb0385adb0a31822e956793d41ba5e6de1ec38f9441b35f2",
+      "digest": "0e3ca2095b72819c90efef7dc6e9b5766afb7d948b09e251827c9028364e4618",
       "discover": {
         "config_paths": [
           "~/.config/opencode/opencode.json",
@@ -107,11 +148,11 @@
     {
       "id": "pi",
       "label": "Pi",
-      "plugin_version": "1.0.0",
-      "spec_version": 1,
+      "plugin_version": "1.0.1",
+      "spec_version": 2,
       "description": "Pi coding agent with native MCP support (0.99+)",
       "download": "dist/pi.zip",
-      "digest": "f253f3dd5cd96abd903395f31eae8db337a6668b3760d346d4421e743718d88a",
+      "digest": "152836666a62c8f81af12220909ef74cc08e9119401f7f3104c2bf8b77c0280f",
       "discover": {
         "config_paths": [
           "~/.pi/agent/mcp.json"

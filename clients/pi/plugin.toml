@@ -1,12 +1,13 @@
 [plugin]
 id = "pi"
 label = "Pi"
-spec_version = 1
-plugin_version = "1.0.0"
+spec_version = 2
+plugin_version = "1.0.1"
 description = "Pi coding agent with native MCP support (0.99+)"
 
 [config]
 format = "json"
+paths = ["~/.pi/agent/mcp.json"]
 servers_key = "mcpServers"
 supported_fields = ["type", "command", "args", "env", "url", "headers", "enabled"]
 reject_disabled = true
@@ -16,7 +17,7 @@ stdio = "command"
 http = "url"
 "streamable-http" = "url"
 
-[gateway_entry]
+[gateway]
 url_key = "url"
 
 [discover]

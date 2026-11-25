@@ -1,15 +1,16 @@
 [plugin]
 id = "cursor"
 label = "Cursor"
-spec_version = 1
+spec_version = 2
 plugin_version = "1.0.0"
 
 [config]
 format = "json"
+paths = ["~/.cursor/mcp.json"]
 servers_key = "mcpServers"
 supported_fields = ["command", "args", "env", "url", "headers"]
 
-[gateway_entry]
+[gateway]
 url_key = "url"
 
 [discover]

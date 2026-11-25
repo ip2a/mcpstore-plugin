@@ -1,144 +1,115 @@
 # MCPStore Client Plugins
 
-Community-maintained MCP client adapters for [MCPStore](https://github.com/ip2a/mcpstore). Each plugin is a declarative manifest describing how to detect, configure, and integrate one coding client with MCPStore's gateway.
+The official plugin source for [MCPStore](https://github.com/ip2a/mcpstore): one declarative manifest per coding client, describing how to detect it, which MCP config documents the engine may write, and how to integrate it with MCPStore's gateway.
 
 [![Validate](https://github.com/ip2a/mcpstore-plugin/actions/workflows/validate.yml/badge.svg)](https://github.com/ip2a/mcpstore-plugin/actions/workflows/validate.yml)
 
 ## Available Plugins
 
-See [`clients/`](clients/) for all available plugins:
+See [`clients/`](clients/):
 
-- **Claude Code** (`claude`) - Anthropic's Claude Code CLI
-- **Codex** (`codex`) - Codex agent (TOML config)
-- **Cursor** (`cursor`) - Cursor IDE
-- **OpenCode** (`opencode`) - OpenCode with array command syntax
-- **Pi** (`pi`) - Pi coding agent with native MCP
-- **Oh My Pi** (`omp`) - Oh My Pi variant
+- **Claude Code** (`claude`) — Anthropic's Claude Code CLI
+- **Codex** (`codex`) — Codex agent (TOML config)
+- **Cursor** (`cursor`) — Cursor IDE
+- **OpenCode** (`opencode`) — OpenCode with array command syntax
+- **Pi** (`pi`) — Pi coding agent with native MCP
+- **Oh My Pi** (`omp`) — Oh My Pi variant
+- **Droid** (`droid`) — Factory Droid CLI (`~/.factory/mcp.json`, typed like Claude Code)
+- **Kimi Code** (`kimi`) — Kimi Code CLI (`~/.kimi-code/mcp.json` or legacy `~/.kimi/mcp.json`, `transport` on url entries)
 
-## Installation
+## How the daemon consumes this repository
 
-```bash
-# Install a plugin from this repository
-mcpstore plugin install https://github.com/ip2a/mcpstore-plugin/clients/your-client
-
-# Or clone the entire repository
-git clone https://github.com/ip2a/mcpstore-plugin.git
-mcpstore plugin install ./mcpstore-plugin/clients/your-client
-```
+The daemon fetches one URL — `index.json` at the configured `plugins.market_url` — and caches it under `~/.mcpstore/plugins/.market-catalog.json`. Every later list, install, and update reads that cache; `mcpstore plugin refresh` (or a daemon start) is the only thing that fetches. Zip archives under `dist/` are downloaded, blake3-verified, and unpacked as plugin folders.
 
 ## Contributing
 
-Want to add support for a new client? See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Want to add support for a new client? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Quick steps:
 1. Fork this repository
 2. Copy an existing plugin as a template
 3. Edit `plugin.toml` with your client's settings
-4. Submit a PR (CI validates automatically)
+4. Run `python3 scripts/generate-index.py` (CI enforces `--check`)
+5. Submit a PR
 
 ---
 
-# MCPStore Client Plugins
-
-This directory defines MCP client adapters as declarative plugins. Each plugin is a self-contained folder describing how to detect, configure, and integrate one coding client with MCPStore's gateway.
-
-## Plugin Structure
-
-Each plugin is a folder containing:
+## Plugin structure
 
 ```
 <client-id>/
   plugin.toml    # Required: manifest describing client integration
-  icon.svg       # Optional: client icon
+  icon.svg       # Optional: shipped alongside, declared via icon + icon_source
 ```
 
 The folder name **must** match `plugin.id` in the manifest.
 
-## Manifest Specification
+## Manifest specification (protocol v2)
 
-Every `plugin.toml` must conform to this structure:
+Every `plugin.toml` must conform to this structure. Unknown fields are errors (`deny_unknown_fields`); `spec_version` other than `2` is an error. There is no v1 compatibility path.
 
 ### `[plugin]` (required)
 
 - **`id`** (string, required): Unique identifier matching folder name. Must match `^[a-z][a-z0-9-]*$`.
 - **`label`** (string, required): Human-readable client name (English).
-- **`spec_version`** (integer, required): Must be `1` for this spec version.
+- **`spec_version`** (integer, required): Must be `2`.
+- **`plugin_version`** (string, required): `MAJOR.MINOR.PATCH`; the catalog compares it against installed versions to offer updates.
 - **`description`** (string, optional): Brief description of the client.
-- **`icon`** (string, optional): Relative path to icon file (must resolve inside plugin folder).
+- **`icon`** + **`icon_source`** (strings, optional, paired): Icon file shipped in the plugin folder, and where it came from. Declaring one without the other is an error; the icon must resolve inside the plugin folder.
 
-### `[config]` (required)
+### `[config]` (optional; required for wiring)
 
-- **`format`** (string, required): Configuration file format. Must be `"json"` or `"toml"`.
-- **`servers_key`** (string, required): Top-level key where MCP servers are stored (e.g., `"mcpServers"`, `"context_servers"`).
-- **`supported_fields`** (array of strings, required): Field names accepted in server entries. Any other field causes import rejection.
-- **`command_shape`** (string, optional, default `"string"`): How the command field is represented:
-  - `"string"`: Single string value (Claude, Cursor, Codex).
-  - `"array"`: Array of strings with first element as executable (OpenCode).
-- **`env_key`** (string, optional, default `"env"`): The key holding the environment map, when the client names it differently (OpenCode uses `"environment"`).
-- **`type_map`** (table, optional): When present, an entry's `type` field must be one of these values, and the field it maps to (`"command"` or `"url"`) must be set. A `type` value outside the map is rejected. Examples: OpenCode `{ local = "command", remote = "url" }`; Pi `{ stdio = "command", http = "url" }`; omp `{ http = "url" }` (entries typed `sse` are refused).
-- **`reject_disabled`** (boolean, optional, default `false`): If `true`, refuse to import entries with `enabled: false`.
+The MCP document(s) the engine may read and write. Absent means **detect-only**: the client is discovered and reported, but import and gateway wiring refuse.
 
-### `[gateway_entry]` (optional)
+- **`paths`** (array of strings, required): The writable MCP documents, in priority order; first existing file wins for reads and writes. `~` is expanded. Platform variants `paths_macos` / `paths_linux` / `paths_windows` are optional overrides.
+- **`format`** (string, default `"json"`): `"json"` or `"toml"`.
+- **`servers_key`** (string, default `"mcpServers"`): Top-level key where MCP servers are stored.
+- **`supported_fields`** (array of strings): Field names accepted in server entries; any other field causes import rejection.
+- **`command_shape`** (string, default `"string"`): `"string"` (Claude, Cursor, Codex) or `"array"` (OpenCode: first element is the executable).
+- **`env_key`** (string, default `"env"`): The key holding the environment map, when the client names it differently (OpenCode uses `"environment"`).
+- **`type_map`** (table, optional): When present, an entry's `type` field must be one of these values, and the field it maps to (`"command"` or `"url"`) must be set. A `type` value outside the map is rejected. Examples: OpenCode `{ local = "command", remote = "url" }`; Pi `{ stdio = "command", http = "url" }`.
+- **`reject_disabled`** (boolean, default `false`): If `true`, refuse to import entries with `enabled: false`.
 
-If absent, this client does not support remote MCP servers (e.g., Claude Desktop's stdio-only limitation).
+### `[gateway]` (optional)
 
-- **`url_key`** (string, optional, default `"url"`): Field name for gateway URL in generated entries.
+The gateway entry shape as this client's document stores it. Requires `[config]`: a client without a writable MCP document cannot hold a gateway entry.
+
+- **`url_key`** (string, default `"url"`): Field name for the gateway URL in generated entries.
 - **`extra`** (table, optional): Additional fixed fields to include in gateway entries (e.g., OpenCode's `{ type = "remote", enabled = true }`).
-- **`supports_remote`** (boolean, optional, default `true`): Whether client accepts remote servers. If `false`, gateway wiring fails with clear error.
 
-### `[discover]` (at least one field required)
+### `[discover]` (required, at least one field)
 
-How to detect this client on the system:
+Detection evidence — where this client leaves traces. Deliberately separate from `[config]`: discovering a client does not mean any file is writable.
 
 - **`config_paths`** (array of strings, optional): Config file candidates in priority order. `~` is expanded. First existing file wins.
-- **`config_paths_macos`** / **`config_paths_linux`** / **`config_paths_windows`** (array, optional): Platform-specific overrides for `config_paths`.
-- **`config_dirs`** (array of strings, optional): Directories whose existence suggests the client. Fallback after config file search.
+- **`config_paths_macos`** / **`config_paths_linux`** / **`config_paths_windows`** (array, optional): Platform-specific overrides.
+- **`config_dirs`** (array of strings, optional): Directories whose existence suggests the client. Fallback after config files.
 - **`config_dirs_macos`** / **`config_dirs_linux`** / **`config_dirs_windows`** (array, optional): Platform-specific overrides.
-- **`cli_commands`** (array of strings, optional): CLI executables to search for on PATH. Last resort after files and directories.
+- **`cli_commands`** (array of strings, optional): CLI executables to search for on PATH. Last resort.
 
-At least one of `config_paths`, `config_dirs`, or `cli_commands` must be non-empty.
+## Rules and constraints
 
-## Rules and Constraints
+1. **Folder name = plugin id**: enforced at load time.
+2. **Unknown fields are errors**: typos fail loudly; old field names (`gateway_entry`, v1 manifests) are rejected.
+3. **Path rules**: `[config] paths` and `[discover]` paths must start with `~` or be absolute.
+4. **Icon provenance**: `icon` and `icon_source` are all-or-nothing; the file must exist in the plugin folder.
+5. **Gateway needs config**: `[gateway]` without `[config]` is rejected.
+6. **Fail loud**: malformed manifests, missing icon files, duplicate ids, and incompatible `spec_version` all produce named errors. Plugins never silently fail.
 
-1. **Folder name = plugin ID**: Enforced at load time.
-2. **Unknown fields are errors**: TOML parsing uses `deny_unknown_fields`. Typos fail loudly.
-3. **Path rules**:
-   - All `config_paths` and `config_dirs` must start with `~` or be absolute paths.
-   - Relative paths are forbidden to prevent ambiguity.
-   - Icon paths must resolve inside the plugin folder.
-4. **Field validation**:
-   - `id`: Must match `^[a-z][a-z0-9-]*$`.
-   - `spec_version`: Must equal `1`.
-   - `format`: Must be `"json"` or `"toml"`.
-   - `command_shape`: Must be `"string"` or `"array"`.
-5. **Import behavior**:
-   - Server entries with fields not in `supported_fields` are rejected with named field list.
-   - When `type_map` is set, a `type` value outside the map is rejected, and the mapped field must be present.
-   - If `reject_disabled=true`, entries with `enabled: false` are skipped with clear message.
-6. **Fail loud**: Malformed manifests, missing icon files, duplicate IDs, and incompatible `spec_version` all produce named errors. Plugins never silently fail.
+## Index
 
-## Built-in vs Third-party
-
-- **Built-in plugins** (this directory): Embedded in the MCPStore binary via `include_str!()`.
-- **Third-party plugins**: Future support will load from user directories like `~/.mcpstore/plugins/` using the same `ManifestSetup` code path.
-
-Both use identical manifest format and validation logic.
+`index.json` (generated) is one document: `spec_version` (must be `2`) and `plugins[]`, each with `id`, `label`, `plugin_version`, `spec_version`, `description`, `download` (repo-relative zip path), `digest` (blake3 hex of the zip), `discover` (verbatim from the manifest), and `icon`/`icon_source` when present. It carries no timestamp — regeneration is deterministic, and a clean checkout rebuilt twice is byte-identical.
 
 ## Validation
 
-Before submitting:
+One command, locally:
 
-1. Run `mcpstore plugin validate <plugin-folder>` to check manifest correctness.
-2. Ensure the manifest matches `plugin.schema.json` (TODO: schema file).
-3. Test that `icon` (if present) resolves and is valid SVG.
+```bash
+python3 scripts/generate-index.py --check
+```
+
+Regenerates everything in memory and verifies `dist/` zips and `index.json` are exactly what the current manifests produce. CI runs the same check. `python3 scripts/generate-index.py` (without `--check`) writes them.
 
 ## Examples
 
-See the built-in client folders (`claude/`, `codex/`, `opencode/`, `cursor/`, `pi/`, `omp/`) for reference implementations covering all format variations.
-
-## Future Work
-
-- `plugin.schema.json` for machine validation
-- Multi-language labels (`label_zh`, `label_ja`)
-- Plugin distribution channels (git, zip)
-- User plugin directory scanning
+See the client folders (`claude/`, `codex/`, `opencode/`, `cursor/`, `pi/`, `omp/`, `droid/`, `kimi/`) for reference implementations covering all format variations.

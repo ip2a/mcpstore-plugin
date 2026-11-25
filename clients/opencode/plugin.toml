@@ -1,11 +1,12 @@
 [plugin]
 id = "opencode"
 label = "OpenCode"
-spec_version = 1
+spec_version = 2
 plugin_version = "1.0.0"
 
 [config]
 format = "json"
+paths = ["~/.config/opencode/opencode.json", "~/.opencode.json"]
 servers_key = "mcp"
 supported_fields = ["type", "command", "url", "headers", "enabled", "environment"]
 command_shape = "array"
@@ -16,7 +17,7 @@ reject_disabled = true
 local = "command"
 remote = "url"
 
-[gateway_entry]
+[gateway]
 url_key = "url"
 extra = { type = "remote", enabled = true }
 

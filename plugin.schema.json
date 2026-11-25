@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "MCPStore Client Plugin Manifest",
+  "title": "MCPStore Client Plugin Manifest (protocol v2)",
   "type": "object",
-  "required": ["plugin", "config", "discover"],
+  "required": ["plugin", "discover"],
   "additionalProperties": false,
   "properties": {
     "plugin": {
@@ -22,13 +22,13 @@
         },
         "spec_version": {
           "type": "integer",
-          "const": 1,
+          "const": 2,
           "description": "Plugin specification version"
         },
         "plugin_version": {
           "type": "string",
           "pattern": "^\\d+\\.\\d+\\.\\d+$",
-          "description": "Plugin content version (MAJOR.MINOR.PATCH), compared against the market index for update hints"
+          "description": "Plugin content version (MAJOR.MINOR.PATCH), compared against the catalog for updates"
         },
         "description": {
           "type": "string",
@@ -36,24 +36,51 @@
         },
         "icon": {
           "type": "string",
-          "description": "Relative path to icon file (must resolve inside plugin folder)"
+          "description": "Icon file inside the plugin folder; must be declared together with icon_source and must exist"
+        },
+        "icon_source": {
+          "type": "string",
+          "description": "Where the icon came from; must be declared together with icon"
         }
       }
     },
     "config": {
       "type": "object",
-      "required": ["format", "servers_key", "supported_fields"],
+      "required": ["paths"],
       "additionalProperties": false,
+      "description": "The MCP document(s) the engine may read and write. Absent means detect-only: import and wiring refuse.",
       "properties": {
+        "paths": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Writable MCP documents in priority order (~ expanded); first existing file wins"
+        },
+        "paths_macos": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "macOS-specific override for paths"
+        },
+        "paths_linux": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Linux-specific override for paths"
+        },
+        "paths_windows": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Windows-specific override for paths"
+        },
         "format": {
           "type": "string",
           "enum": ["json", "toml"],
-          "description": "Configuration file format"
+          "description": "Configuration file format (default json)"
         },
         "servers_key": {
           "type": "string",
           "minLength": 1,
-          "description": "Top-level key where MCP servers are stored"
+          "description": "Top-level key where MCP servers are stored (default mcpServers)"
         },
         "supported_fields": {
           "type": "array",
@@ -84,9 +111,10 @@
         }
       }
     },
-    "gateway_entry": {
+    "gateway": {
       "type": "object",
       "additionalProperties": false,
+      "description": "Gateway entry shape; requires a [config] section",
       "properties": {
         "url_key": {
           "type": "string",
@@ -96,17 +124,13 @@
         "extra": {
           "type": "object",
           "description": "Additional fixed fields to include in gateway entries"
-        },
-        "supports_remote": {
-          "type": "boolean",
-          "default": true,
-          "description": "Whether client accepts remote MCP servers"
         }
       }
     },
     "discover": {
       "type": "object",
       "additionalProperties": false,
+      "description": "Detection evidence, separate from [config]: discovering a client does not mean any file is writable",
       "properties": {
         "config_paths": {
           "type": "array",
@@ -166,5 +190,11 @@
         { "required": ["cli_commands"] }
       ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": { "required": ["gateway"] },
+      "then": { "required": ["config"] }
+    }
+  ]
 }

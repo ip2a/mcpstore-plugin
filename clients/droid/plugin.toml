@@ -1,0 +1,26 @@
+[plugin]
+id = "droid"
+label = "Droid"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Factory Droid CLI. User-wide MCP servers live in ~/.factory/mcp.json under mcpServers, typed stdio/http/sse like Claude Code (docs.factory.ai/cli/configuration/mcp, verified against magpie v0.1.4757 internal/library/targets.go)."
+
+[config]
+format = "json"
+paths = ["~/.factory/mcp.json"]
+servers_key = "mcpServers"
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+
+[config.type_map]
+stdio = "command"
+http = "url"
+sse = "url"
+
+[gateway]
+url_key = "url"
+extra = { type = "http" }
+
+[discover]
+config_paths = ["~/.factory/mcp.json"]
+config_dirs = ["~/.factory"]
+cli_commands = ["droid"]
