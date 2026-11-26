@@ -1,0 +1,44 @@
+icon.svg - Gemini CLI mark (LobeHub key "geminicli-color", magpie agent icon key "geminicli-color")
+for market plugin id "gemini" (Gemini CLI)
+
+Source: byte-identical copy of @lobehub/icons-static-svg@1.106.0 icons/geminicli-color.svg
+  npm:    https://www.npmjs.com/package/@lobehub/icons-static-svg
+  project: https://github.com/lobehub/lobe-icons (MIT)
+  sha256: c2f54ebaa4c3b9191c6a07f7b0c66bc78e4abe486003dc564469cf650672663e
+  also verified byte-identical to yetone/magpie v0.1.4801 (commit 9cbf787cca8260e7ccc0d46b601b2c137ada1a5f)
+  internal/gui/assets/icons/geminicli-color.svg - the copy shipped here is that file, unmodified.
+
+License: the SVG vector file is distributed by LobeHub under the MIT license
+(see full license below). MIT permits this
+redistribution with this notice.
+
+Trademark: "Gemini CLI" and this mark are trademarks of Google LLC. The MIT
+license covers only the SVG file, not the mark itself. This file is carried
+solely to identify which MCP client the market plugin configures; no
+endorsement by or affiliation with the owner is implied, and no trademark
+right is granted. On the owner's request the file is withdrawn.
+
+Rendering: plain static SVG, no script/animation/external references;
+fixed brand colours (render via <img> as-is).
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

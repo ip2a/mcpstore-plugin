@@ -1,0 +1,19 @@
+[plugin]
+id = "kigi"
+label = "Kigi"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+config_dirs = ["~/.kigi"]
+config_paths = ["~/.kigi/config.toml"]
+
+[config]
+paths = ["~/.kigi/config.toml"]
+format = "toml"
+servers_key = "mcp_servers"
+supported_fields = ["command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"

@@ -1,0 +1,11 @@
+[plugin]
+id = "deveco"
+label = "DevEco Code"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["deveco"]
+config_dirs = ["~/.config/deveco"]
+config_paths = ["~/.config/deveco/deveco.json"]

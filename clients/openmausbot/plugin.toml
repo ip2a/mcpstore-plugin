@@ -1,0 +1,10 @@
+[plugin]
+id = "openmausbot"
+label = "OpenMausBot"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.openmausbot"]
+config_paths = ["~/.openmausbot/config.json"]

@@ -1,0 +1,11 @@
+[plugin]
+id = "openclaw"
+label = "OpenClaw"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["openclaw"]
+config_dirs = ["~/.openclaw"]
+config_paths = ["~/.openclaw/openclaw.json"]

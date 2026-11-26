@@ -2,13 +2,287 @@
   "spec_version": 2,
   "plugins": [
     {
+      "id": "agy",
+      "label": "Antigravity CLI",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/agy.zip",
+      "digest": "969971fb5c6f7466babdcd9d8b2ddf3d84a0f3265bcd4ed6b445043ed8730866",
+      "discover": {
+        "cli_commands": [
+          "agy"
+        ],
+        "config_dirs": [
+          "~/.gemini/antigravity-cli"
+        ],
+        "config_paths": [
+          "~/.gemini/antigravity-cli/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "aionui",
+      "label": "AionUi",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/aionui.zip",
+      "digest": "72991bce6ed33e566e57c3e04d8ccfbfcff1f920ca9b495213ab03b37a84ed1d",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/AionUi/aionui"
+        ]
+      }
+    },
+    {
+      "id": "air",
+      "label": "JetBrains Air",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/air.zip",
+      "digest": "f6a7ad9fe2cea3a932cf2bd6e6dffe20473822022b7fa58ebbe7708580ae5c2e",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/JetBrains/Air"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/JetBrains/Air/acp.json"
+        ]
+      }
+    },
+    {
+      "id": "air-ide",
+      "label": "Air (JetBrains IDEs)",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/air-ide.zip",
+      "digest": "06ab8cb7c23d5353fd1ba8ce334bf73e6043b8bf08537107bc8532c3bbd78f40",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/JetBrains/IntelliJIdea2026.2",
+          "~/Library/Application Support/JetBrains/IntelliJIdea2026.3",
+          "~/Library/Application Support/JetBrains/PyCharm2026.2",
+          "~/Library/Application Support/JetBrains/PyCharm2026.3",
+          "~/Library/Application Support/JetBrains/GoLand2026.2",
+          "~/Library/Application Support/JetBrains/GoLand2026.3",
+          "~/Library/Application Support/JetBrains/WebStorm2026.2",
+          "~/Library/Application Support/JetBrains/WebStorm2026.3",
+          "~/Library/Application Support/JetBrains/CLion2026.2",
+          "~/Library/Application Support/JetBrains/CLion2026.3",
+          "~/Library/Application Support/JetBrains/Rider2026.2",
+          "~/Library/Application Support/JetBrains/Rider2026.3",
+          "~/Library/Application Support/JetBrains/PhpStorm2026.2",
+          "~/Library/Application Support/JetBrains/PhpStorm2026.3",
+          "~/Library/Application Support/JetBrains/RustRover2026.2",
+          "~/Library/Application Support/JetBrains/RustRover2026.3"
+        ],
+        "config_dirs_linux": [
+          "~/.config/JetBrains/IntelliJIdea2026.2",
+          "~/.config/JetBrains/IntelliJIdea2026.3",
+          "~/.config/JetBrains/PyCharm2026.2",
+          "~/.config/JetBrains/PyCharm2026.3",
+          "~/.config/JetBrains/GoLand2026.2",
+          "~/.config/JetBrains/GoLand2026.3",
+          "~/.config/JetBrains/WebStorm2026.2",
+          "~/.config/JetBrains/WebStorm2026.3",
+          "~/.config/JetBrains/CLion2026.2",
+          "~/.config/JetBrains/CLion2026.3",
+          "~/.config/JetBrains/Rider2026.2",
+          "~/.config/JetBrains/Rider2026.3",
+          "~/.config/JetBrains/PhpStorm2026.2",
+          "~/.config/JetBrains/PhpStorm2026.3",
+          "~/.config/JetBrains/RustRover2026.2",
+          "~/.config/JetBrains/RustRover2026.3"
+        ],
+        "config_dirs_windows": [
+          "~/AppData/Roaming/JetBrains/IntelliJIdea2026.2",
+          "~/AppData/Roaming/JetBrains/IntelliJIdea2026.3",
+          "~/AppData/Roaming/JetBrains/PyCharm2026.2",
+          "~/AppData/Roaming/JetBrains/PyCharm2026.3",
+          "~/AppData/Roaming/JetBrains/GoLand2026.2",
+          "~/AppData/Roaming/JetBrains/GoLand2026.3",
+          "~/AppData/Roaming/JetBrains/WebStorm2026.2",
+          "~/AppData/Roaming/JetBrains/WebStorm2026.3",
+          "~/AppData/Roaming/JetBrains/CLion2026.2",
+          "~/AppData/Roaming/JetBrains/CLion2026.3",
+          "~/AppData/Roaming/JetBrains/Rider2026.2",
+          "~/AppData/Roaming/JetBrains/Rider2026.3",
+          "~/AppData/Roaming/JetBrains/PhpStorm2026.2",
+          "~/AppData/Roaming/JetBrains/PhpStorm2026.3",
+          "~/AppData/Roaming/JetBrains/RustRover2026.2",
+          "~/AppData/Roaming/JetBrains/RustRover2026.3"
+        ]
+      }
+    },
+    {
+      "id": "alma",
+      "label": "Alma",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/alma.zip",
+      "digest": "a51296f2efe61c8a8e04a14bea0a5f6905dcce41c00cfc1a9f57ff7416b428c0",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/alma"
+        ]
+      }
+    },
+    {
+      "id": "ante",
+      "label": "Ante",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/ante.zip",
+      "digest": "98bb67e23695b3159163be60b1fa3fce9e315127d83beae66e4e4f3a6bb65d54",
+      "discover": {
+        "cli_commands": [
+          "ante"
+        ],
+        "config_dirs": [
+          "~/.ante"
+        ],
+        "config_paths": [
+          "~/.ante/catalog.json"
+        ]
+      }
+    },
+    {
+      "id": "antigravity",
+      "label": "Antigravity",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/antigravity.zip",
+      "digest": "d6d33e590982ef34cdcf725df8016a56db3b17c689844c0a40246299a0e71c6b",
+      "discover": {
+        "config_dirs": [
+          "~/.antigravity"
+        ],
+        "config_paths": [
+          "~/.antigravity/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "aside",
+      "label": "Aside",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/aside.zip",
+      "digest": "14a01c5f58bf532791a9dd9ffcc1ab87310ffa48d007dc9a89d1d45919de4a77",
+      "discover": {
+        "cli_commands": [
+          "aside"
+        ],
+        "config_dirs": [
+          "~/.aside"
+        ],
+        "config_paths": [
+          "~/.aside/u/0/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "astrbot",
+      "label": "AstrBot",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/astrbot.zip",
+      "digest": "ab4a78c70588b46295fea20b7e8727e9f8c54f8eac38d4b90601e7ea635d1c9c",
+      "discover": {
+        "cli_commands": [
+          "astrbot"
+        ],
+        "config_dirs": [
+          "~/.astrbot/data"
+        ],
+        "config_paths": [
+          "~/.astrbot/data/cmd_config.json"
+        ]
+      }
+    },
+    {
+      "id": "atomcode",
+      "label": "AtomCode",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/atomcode.zip",
+      "digest": "2ec446c8c53d50df4f74f625778e871bcd7c77284e2de20e763f96f52ba4937c",
+      "discover": {
+        "cli_commands": [
+          "atomcode"
+        ],
+        "config_dirs": [
+          "~/.atomcode"
+        ],
+        "config_paths": [
+          "~/.atomcode/config.toml"
+        ]
+      }
+    },
+    {
+      "id": "avibe",
+      "label": "Avibe",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/avibe.zip",
+      "digest": "4fd6bd93139380c731ec7c376487440050e18ba43529d8b5e8781c89fa68b451",
+      "discover": {
+        "config_dirs": [
+          "~/.avibe"
+        ],
+        "config_paths": [
+          "~/.avibe/config/config.json"
+        ]
+      }
+    },
+    {
+      "id": "cherrystudio",
+      "label": "Cherry Studio",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/cherrystudio.zip",
+      "digest": "16551a2ff1fa6c4d37889ea9e464b0cc2dd858f7d59128d6b997c39fe98a6a05",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/CherryStudio"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cherrystudio-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cherrystudio-color.svg"
+    },
+    {
+      "id": "cindy",
+      "label": "Cindy",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/cindy.zip",
+      "digest": "0cfe6eb6ce0aba2969f2a6c4d06406be56068f55a49b59ea2f5e4575d8c5c968",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/Cindy"
+        ]
+      }
+    },
+    {
       "id": "claude",
       "label": "Claude Code",
-      "plugin_version": "1.0.1",
+      "plugin_version": "1.0.2",
       "spec_version": 2,
-      "description": null,
+      "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/claude.zip",
-      "digest": "68940f19f5b140b98418d22ff35a1e22a7c05124d0f5a0b36e2d9058cfbbdbc1",
+      "digest": "6cf48e5c9a06ff6785f031f5ec581b191615eb88f47b9ed1847ec780da1bce6c",
       "discover": {
         "config_paths": [
           "~/.claude.json"
@@ -19,16 +293,109 @@
         "cli_commands": [
           "claude"
         ]
-      }
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claudecode-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claudecode-color.svg"
+    },
+    {
+      "id": "claude-desktop",
+      "label": "Claude Desktop",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration import; no HTTP gateway wiring.",
+      "download": "dist/claude-desktop.zip",
+      "digest": "d1c54e9b9c9198f620604be0923e663a862e3f468c1bb8dd32d5ea1a24404b6c",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/Claude"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/Claude/claude_desktop_config.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+    },
+    {
+      "id": "claude-science",
+      "label": "Claude Science",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/claude-science.zip",
+      "digest": "8b28d46cd142d6611942716ac005e4ae4e7556b5f33ec9e10a4d0830118f8b28",
+      "discover": {
+        "cli_commands": [
+          "claude-science"
+        ],
+        "config_paths": [
+          "~/.local/bin/claude-science"
+        ],
+        "config_paths_windows": [
+          "~/AppData/Local/Programs/ClaudeScience/claude-science.exe",
+          "~/.local/bin/claude-science.exe"
+        ],
+        "config_paths_macos": [
+          "/Applications/Claude Science.app/Contents/Resources/bin/claude-science",
+          "~/Applications/Claude Science.app/Contents/Resources/bin/claude-science",
+          "~/.local/bin/claude-science"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+    },
+    {
+      "id": "cline",
+      "label": "Cline",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/cline.zip",
+      "digest": "46162f1e7a19f225910f83b67e42c29189d6494ba739d05794325c0b47f103f9",
+      "discover": {
+        "cli_commands": [
+          "cline"
+        ],
+        "config_dirs": [
+          "~/.cline"
+        ],
+        "config_paths": [
+          "~/.cline/data/settings/providers.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cline.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cline.svg"
+    },
+    {
+      "id": "codebuddy",
+      "label": "CodeBuddy",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/codebuddy.zip",
+      "digest": "653e429b6311160789391b2ff72186871854a0c599bb8580658bf50bd51ce32e",
+      "discover": {
+        "cli_commands": [
+          "codebuddy"
+        ],
+        "config_dirs": [
+          "~/.codebuddy"
+        ],
+        "config_paths": [
+          "~/.codebuddy/models.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codebuddy-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codebuddy-color.svg"
     },
     {
       "id": "codex",
       "label": "Codex",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 2,
-      "description": null,
+      "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/codex.zip",
-      "digest": "1707eba61728c566c2434dc6b7108bdabde35409e53b8c1693fdd188dec7f9a7",
+      "digest": "bcbe42937049e0015801a10d255c70e1c9492a8adf8f8572ced012ada503e9d7",
       "discover": {
         "config_paths": [
           "~/.codex/config.toml"
@@ -39,16 +406,164 @@
         "cli_commands": [
           "codex"
         ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codex-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codex-color.svg"
+    },
+    {
+      "id": "commandcode",
+      "label": "Command Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/commandcode.zip",
+      "digest": "1f75ac8aa0b8fbcb4f2d648a85838322038c4c266957df1772ec1348389fbe58",
+      "discover": {
+        "cli_commands": [
+          "command-code"
+        ],
+        "config_dirs": [
+          "~/.commandcode"
+        ],
+        "config_paths": [
+          "~/.commandcode/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "copilot",
+      "label": "Copilot CLI",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/copilot.zip",
+      "digest": "d346c202161e5deec2d2bd9b8cc9159c340e23d3a8e8382f32b44b3d373d93cb",
+      "discover": {
+        "cli_commands": [
+          "copilot"
+        ],
+        "config_dirs": [
+          "~/.copilot"
+        ],
+        "config_paths": [
+          "~/.copilot/settings.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg"
+    },
+    {
+      "id": "copilot-jetbrains",
+      "label": "Copilot (JetBrains)",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/copilot-jetbrains.zip",
+      "digest": "d7c8528b886a0c7343f20d205fe7002eb689348c6f6c45022ff510e696599d49",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/JetBrains/IntelliJIdea2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/IntelliJIdea2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/PyCharm2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/PyCharm2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/GoLand2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/GoLand2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/WebStorm2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/WebStorm2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/CLion2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/CLion2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/Rider2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/Rider2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/PhpStorm2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/PhpStorm2026.3/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/RustRover2026.2/plugins/github-copilot-intellij",
+          "~/Library/Application Support/JetBrains/RustRover2026.3/plugins/github-copilot-intellij"
+        ],
+        "config_dirs_linux": [
+          "~/.local/share/JetBrains/IntelliJIdea2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/IntelliJIdea2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/PyCharm2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/PyCharm2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/GoLand2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/GoLand2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/WebStorm2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/WebStorm2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/CLion2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/CLion2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/Rider2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/Rider2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/PhpStorm2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/PhpStorm2026.3/github-copilot-intellij",
+          "~/.local/share/JetBrains/RustRover2026.2/github-copilot-intellij",
+          "~/.local/share/JetBrains/RustRover2026.3/github-copilot-intellij"
+        ],
+        "config_dirs_windows": [
+          "~/AppData/Roaming/JetBrains/IntelliJIdea2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/IntelliJIdea2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/PyCharm2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/PyCharm2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/GoLand2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/GoLand2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/WebStorm2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/WebStorm2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/CLion2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/CLion2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/Rider2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/Rider2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/PhpStorm2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/PhpStorm2026.3/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/RustRover2026.2/plugins/github-copilot-intellij",
+          "~/AppData/Roaming/JetBrains/RustRover2026.3/plugins/github-copilot-intellij"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg"
+    },
+    {
+      "id": "craft-agents",
+      "label": "Craft Agents",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/craft-agents.zip",
+      "digest": "14b7edd9eaa8c97bb6ab4adb6c006874e2f2304b96ab976bee0d5a5dcafcc6c1",
+      "discover": {
+        "config_dirs": [
+          "~/.craft-agent"
+        ],
+        "config_paths": [
+          "~/.craft-agent/config.json"
+        ]
+      }
+    },
+    {
+      "id": "crush",
+      "label": "Crush",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/crush.zip",
+      "digest": "3c50244f36441de85fe1a5c83a35bd274f08cfa075e6e6c6d68b389d522d9898",
+      "discover": {
+        "cli_commands": [
+          "crush"
+        ],
+        "config_dirs": [
+          "~/.config/crush"
+        ],
+        "config_paths": [
+          "~/.config/crush/crush.json"
+        ]
       }
     },
     {
       "id": "cursor",
       "label": "Cursor",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 2,
-      "description": null,
+      "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/cursor.zip",
-      "digest": "f3375adc4fbf6900a131e1bf99ebc440c2d949c4626a8031be83cd675e4be2ba",
+      "digest": "261334667eaaca66c21d9c8f5f5d0fcb7bdcc3d3a5b22ccf26aa30bf0baadc5d",
       "discover": {
         "config_paths": [
           "~/.cursor/mcp.json"
@@ -59,16 +574,94 @@
         "cli_commands": [
           "cursor"
         ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
+    },
+    {
+      "id": "cursor-local",
+      "label": "Cursor Private Inference",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/cursor-local.zip",
+      "digest": "42583a9c1c71852bdfb979bfa97be6dc8b374fa56f775b192570bc3bf8011bbc",
+      "discover": {
+        "config_paths_macos": [
+          "/Applications/Cursor Private Inference.app/Contents/Resources/app/product.json",
+          "~/Applications/Cursor Private Inference.app/Contents/Resources/app/product.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
+    },
+    {
+      "id": "deveco",
+      "label": "DevEco Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/deveco.zip",
+      "digest": "27d390e1d680958962abfa45584dc71620adf79766bcc3b45ac291c6e8a35e69",
+      "discover": {
+        "cli_commands": [
+          "deveco"
+        ],
+        "config_dirs": [
+          "~/.config/deveco"
+        ],
+        "config_paths": [
+          "~/.config/deveco/deveco.json"
+        ]
+      }
+    },
+    {
+      "id": "devin",
+      "label": "Devin",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/devin.zip",
+      "digest": "31ffce96bc4c229e446e4bbcc707f0e29415c7a4cb8e6b507a2021399d4c241c",
+      "discover": {
+        "cli_commands": [
+          "devin"
+        ],
+        "config_dirs": [
+          "~/.config/devin"
+        ],
+        "config_paths": [
+          "~/.config/devin/config.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/devin.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/devin.svg"
+    },
+    {
+      "id": "dim",
+      "label": "Dim",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/dim.zip",
+      "digest": "7b8ee0c8819af32875e89ab2002d729410d9db6cbb83a5f384a7f6355300e502",
+      "discover": {
+        "cli_commands": [
+          "dima"
+        ],
+        "config_dirs": [
+          "~/.dimcode-alpha"
+        ]
       }
     },
     {
       "id": "droid",
       "label": "Droid",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 2,
       "description": "Factory Droid CLI. User-wide MCP servers live in ~/.factory/mcp.json under mcpServers, typed stdio/http/sse like Claude Code (docs.factory.ai/cli/configuration/mcp, verified against magpie v0.1.4757 internal/library/targets.go).",
       "download": "dist/droid.zip",
-      "digest": "93e3eaa6c0e2034ad7834d37b3cc8885f8dd24a782628e94beecbe8c58f9a2c9",
+      "digest": "04c3a2a2715481fd1047eed66667a8039e25c25fa2eae5ba59c1a4a2f0fdaccd",
       "discover": {
         "config_paths": [
           "~/.factory/mcp.json"
@@ -82,13 +675,246 @@
       }
     },
     {
+      "id": "ds-bot",
+      "label": "DS Bot",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/ds-bot.zip",
+      "digest": "53a3374ca469a52b628f3e9a1bb5615d2b5dc0acf99c64b79bc4129dd95b543c",
+      "discover": {
+        "config_dirs": [
+          "~/.ds-bot"
+        ],
+        "config_paths": [
+          "~/.ds-bot/profiles/ds-bot/cordis.patch.yml"
+        ],
+        "config_paths_macos": [
+          "/Applications/DS Bot.app/Contents/Info.plist",
+          "~/Applications/DS Bot.app/Contents/Info.plist"
+        ],
+        "config_dirs_macos": [
+          "/Applications/DS Bot.app",
+          "~/Applications/DS Bot.app"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg"
+    },
+    {
+      "id": "dsh",
+      "label": "DeepSeek Harness",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/dsh.zip",
+      "digest": "5abe7b46bb2e0c3ec2e0369a7f22b1c479779e91286cf4fd45df4e0269edee6b",
+      "discover": {
+        "config_dirs": [
+          "~/.dsh"
+        ],
+        "config_paths": [
+          "~/.dsh/profiles/web/cordis.patch.yml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg"
+    },
+    {
+      "id": "empryo",
+      "label": "Empryo",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/empryo.zip",
+      "digest": "d39be64b89d6272918684e4a29b66b77837ed4729344ad279c74814cafa651e9",
+      "discover": {
+        "cli_commands": [
+          "empryo"
+        ],
+        "config_dirs": [
+          "~/.empryo"
+        ],
+        "config_paths": [
+          "~/.empryo/config.json"
+        ]
+      }
+    },
+    {
+      "id": "fx",
+      "label": "fx",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/fx.zip",
+      "digest": "993a9f5ccff4f590b42e17e030787dd976e8e6c5a14406419d67dd106fb5556b",
+      "discover": {
+        "config_paths": [
+          "~/.fx/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini CLI",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/gemini.zip",
+      "digest": "cbe538dfed78dc45990027a6d1d0f5dcd847c9edfb8e491c245d215d63ab1b8d",
+      "discover": {
+        "cli_commands": [
+          "gemini"
+        ],
+        "config_dirs": [
+          "~/.gemini"
+        ],
+        "config_paths": [
+          "~/.gemini/settings.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/geminicli-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/geminicli-color.svg"
+    },
+    {
+      "id": "goose",
+      "label": "Goose",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/goose.zip",
+      "digest": "e1d8f488abde00cf42f2c58a41b47b7e6bf7e9b1d228c767e62d89c3bbe7740d",
+      "discover": {
+        "config_dirs": [
+          "~/.config/goose"
+        ],
+        "config_paths": [
+          "~/.config/goose/config.yaml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/goose.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/goose.svg"
+    },
+    {
+      "id": "grok",
+      "label": "Grok Build",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/grok.zip",
+      "digest": "49f69702831325638ae09eb734e579e84e3d8389eda1f7a287ad2d7deee752b2",
+      "discover": {
+        "config_dirs": [
+          "~/.grok"
+        ],
+        "config_paths": [
+          "~/.grok/config.toml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/xai.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/xai.svg"
+    },
+    {
+      "id": "grok-app",
+      "label": "Grok App",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/grok-app.zip",
+      "digest": "c361c9677ed224d158d4a1bfc690aa7d7285aac4a95653e8837ad63a73dc2cc7",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/com.grokapp.grok-app"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/com.grokapp.grok-app/agent-home/config.toml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/grok.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/grok.svg"
+    },
+    {
+      "id": "hanako",
+      "label": "OpenHanako",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/hanako.zip",
+      "digest": "bf5850491ef06e2a93e4c00872ed2cd80b01f93b2cb99a405a2c698dc95395ee",
+      "discover": {
+        "config_dirs": [
+          "~/.hanako"
+        ],
+        "config_paths": [
+          "~/.hanako/provider-catalog.json"
+        ]
+      }
+    },
+    {
+      "id": "hermes",
+      "label": "Hermes Agent",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/hermes.zip",
+      "digest": "e2e0d049dae339c08201db39e1ef0ab7c4b98d28fa74ba385e8d4769e7150166",
+      "discover": {
+        "cli_commands": [
+          "hermes"
+        ],
+        "config_dirs": [
+          "~/.hermes"
+        ],
+        "config_paths": [
+          "~/.hermes/config.yaml"
+        ]
+      }
+    },
+    {
+      "id": "jcode",
+      "label": "jcode",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/jcode.zip",
+      "digest": "29b294b8eb95625ad228afdd2910fbb6de97a93ad37fda37da1195658c0d8f3b",
+      "discover": {
+        "cli_commands": [
+          "jcode"
+        ],
+        "config_dirs": [
+          "~/.jcode"
+        ],
+        "config_paths": [
+          "~/.jcode/config.toml"
+        ]
+      }
+    },
+    {
+      "id": "kigi",
+      "label": "Kigi",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/kigi.zip",
+      "digest": "3eb7f906868549dd070cebef981e740f3786ec44ef712cde17bb012c9f88658b",
+      "discover": {
+        "config_dirs": [
+          "~/.kigi"
+        ],
+        "config_paths": [
+          "~/.kigi/config.toml"
+        ]
+      }
+    },
+    {
       "id": "kimi",
       "label": "Kimi Code",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 2,
       "description": "Kimi Code CLI (Moonshot AI). MCP servers are the mcp.json in its folder — ~/.kimi-code for the 2.x TypeScript CLI, ~/.kimi for the legacy Python kimi-cli — read alike by both: a url entry carries transport http/sse, a command entry needs none (verified against magpie v0.1.4757 internal/library/targets.go, internal/agent/kimi.go).",
       "download": "dist/kimi.zip",
-      "digest": "4ccebad5c5a1822a8798699edffd8cb31f54489ca9fac23badd17a8246c4123b",
+      "digest": "d172614b1515b846434f176e93430d806103aaeceb1479b8d120f922dfff9e2c",
       "discover": {
         "config_paths": [
           "~/.kimi-code/mcp.json",
@@ -101,16 +927,346 @@
         "cli_commands": [
           "kimi"
         ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/kimi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/kimi.svg"
+    },
+    {
+      "id": "kirocrew",
+      "label": "Kiro Crew",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/kirocrew.zip",
+      "digest": "ede54a24c47fd06b274ee077c993983c1133be6b63f23135659dfcee3cbdc217",
+      "discover": {
+        "config_dirs": [
+          "~/.kiro/crew"
+        ],
+        "config_paths": [
+          "~/.kiro/crew/config.json"
+        ]
+      }
+    },
+    {
+      "id": "kun",
+      "label": "Kun",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/kun.zip",
+      "digest": "e579a2310afad4494b125a4741f39da1d8b6def41990f4266d93721a87fd7355",
+      "discover": {
+        "config_dirs": [
+          "~/.kun/data"
+        ],
+        "config_paths": [
+          "~/.kun/data/model-connections.v2.json"
+        ]
+      }
+    },
+    {
+      "id": "liveagent",
+      "label": "LiveAgent",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/liveagent.zip",
+      "digest": "d247ac11a3f04380967c6b283f7df2308af49d4430b6f22b596358f6cfa0fa86",
+      "discover": {
+        "config_dirs": [
+          "~/.liveagent"
+        ],
+        "config_paths": [
+          "~/.liveagent/config.json"
+        ]
+      }
+    },
+    {
+      "id": "lody",
+      "label": "Lody",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/lody.zip",
+      "digest": "b8e2f541fabe9d49a53f16a24cf27147f1903b15898dfe3b006565e90ea010a6",
+      "discover": {
+        "config_paths": [
+          "~/.lody/workspace-catalog.json",
+          "~/.lody-oss/workspace-catalog.json"
+        ],
+        "config_dirs": [
+          "~/.lody/loro-repo",
+          "~/.lody/agent-binaries",
+          "~/.lody/code-collab-v2",
+          "~/.lody-oss/loro-repo",
+          "~/.lody-oss/agent-binaries",
+          "~/.lody-oss/code-collab-v2"
+        ],
+        "config_dirs_macos": [
+          "~/.lody/loro-repo",
+          "~/.lody/agent-binaries",
+          "~/.lody/code-collab-v2",
+          "~/.lody-oss/loro-repo",
+          "~/.lody-oss/agent-binaries",
+          "~/.lody-oss/code-collab-v2",
+          "~/Library/Application Support/Lody",
+          "~/Library/Application Support/Lody OSS",
+          "~/Library/Application Support/Lody Nightly"
+        ],
+        "config_dirs_linux": [
+          "~/.lody/loro-repo",
+          "~/.lody/agent-binaries",
+          "~/.lody/code-collab-v2",
+          "~/.lody-oss/loro-repo",
+          "~/.lody-oss/agent-binaries",
+          "~/.lody-oss/code-collab-v2",
+          "~/.config/Lody",
+          "~/.config/Lody OSS",
+          "~/.config/Lody Nightly"
+        ],
+        "config_dirs_windows": [
+          "~/.lody/loro-repo",
+          "~/.lody/agent-binaries",
+          "~/.lody/code-collab-v2",
+          "~/.lody-oss/loro-repo",
+          "~/.lody-oss/agent-binaries",
+          "~/.lody-oss/code-collab-v2",
+          "~/AppData/Roaming/Lody",
+          "~/AppData/Roaming/Lody OSS",
+          "~/AppData/Roaming/Lody Nightly"
+        ]
+      }
+    },
+    {
+      "id": "mimocode",
+      "label": "MiMo Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/mimocode.zip",
+      "digest": "4580070b52f9f383299c5e3ed91dd33b9e65135e019c74a6809e55a5f44721f2",
+      "discover": {
+        "cli_commands": [
+          "mimo"
+        ],
+        "config_dirs": [
+          "~/.config/mimocode"
+        ],
+        "config_paths": [
+          "~/.config/mimocode/mimocode.json"
+        ]
+      }
+    },
+    {
+      "id": "minimax-code",
+      "label": "MiniMax Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/minimax-code.zip",
+      "digest": "e1f2e4ba41c9134320efa231aa7ca92cffa1acdf5739f14fb0bfed68a4f7025a",
+      "discover": {
+        "cli_commands": [
+          "mcode"
+        ],
+        "config_dirs": [
+          "~/.minimax"
+        ],
+        "config_paths": [
+          "~/.minimax/config.yaml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/minimax-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/minimax-color.svg"
+    },
+    {
+      "id": "miniq",
+      "label": "miniQ",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/miniq.zip",
+      "digest": "208639c522cbc4528e9c4b51ca99aec94ec1aaef7e99d81a701bb57e6b590691",
+      "discover": {
+        "cli_commands": [
+          "miniq"
+        ],
+        "config_dirs": [
+          "~/.local/share/miniq"
+        ],
+        "config_paths": [
+          "~/.local/share/miniq/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "morph",
+      "label": "Mister Morph",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/morph.zip",
+      "digest": "d94a8125b5070b94e610f2c4941481a210d1f06f5b5e814d086ea01ae59d46b1",
+      "discover": {
+        "config_dirs": [
+          "~/.morph"
+        ],
+        "config_paths": [
+          "~/.morph/config.yaml"
+        ]
+      }
+    },
+    {
+      "id": "mothx",
+      "label": "MothX",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/mothx.zip",
+      "digest": "e3b4d79a4b34d683ccc7175762b839e18ff9679b2369fdd606f02a71467003ea",
+      "discover": {
+        "cli_commands": [
+          "mothx"
+        ],
+        "config_dirs": [
+          "~/.mothx"
+        ],
+        "config_paths": [
+          "~/.mothx/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "mu",
+      "label": "mu",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/mu.zip",
+      "digest": "38341e9a2ad1d848bd70d6bf4ef727c57d8091142e0fbdf5597c83d51f402a11",
+      "discover": {
+        "config_dirs": [
+          "~/.mu/agent"
+        ],
+        "config_paths": [
+          "~/.mu/agent/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "muse",
+      "label": "Muse Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/muse.zip",
+      "digest": "fbeda98155111a5c33291570c13592877dca2428baa18399c1af95545801861c",
+      "discover": {
+        "cli_commands": [
+          "muse"
+        ],
+        "config_dirs": [
+          "~/.config/muse"
+        ],
+        "config_paths": [
+          "~/.config/muse/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "nanobot",
+      "label": "nanobot",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/nanobot.zip",
+      "digest": "0c330f21b9deea82e18562e33a93c6cb2079d176c5ae3bd97effad873698d5a3",
+      "discover": {
+        "config_dirs": [
+          "~/.nanobot"
+        ],
+        "config_paths": [
+          "~/.nanobot/config.json"
+        ]
+      }
+    },
+    {
+      "id": "newmax",
+      "label": "NewMax",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/newmax.zip",
+      "digest": "cdb423f3ef0f43bf8d8648293bfb72fd220d6772394f276fded5de13d125ca8b",
+      "discover": {
+        "config_dirs": [
+          "~/.newmax"
+        ]
+      }
+    },
+    {
+      "id": "nowledge-mem",
+      "label": "Nowledge Mem",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/nowledge-mem.zip",
+      "digest": "2c1d8f33e2d856c822de4e420d3083c3e49d11cba83c3fc585a1c469fb965195",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/co.nowledge.mem.desktop"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/co.nowledge.mem.desktop/remote_llm.json"
+        ]
+      }
+    },
+    {
+      "id": "obsidian",
+      "label": "Obsidian",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/obsidian.zip",
+      "digest": "51e884a9248c143172c061c3a3a4fc0f9d7454a7339d3fca4880007453cd901a",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/obsidian"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/obsidian/obsidian.json"
+        ]
+      }
+    },
+    {
+      "id": "omo",
+      "label": "OmO",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/omo.zip",
+      "digest": "90a7f4a2dac2d6aea9a08dca79406c3a3ab675e276bc150acd2155f3a9d291d7",
+      "discover": {
+        "cli_commands": [
+          "omo"
+        ],
+        "config_dirs": [
+          "~/.omo/agent"
+        ],
+        "config_paths": [
+          "~/.omo/agent/settings.json"
+        ]
       }
     },
     {
       "id": "omp",
       "label": "Oh My Pi",
-      "plugin_version": "1.0.0",
+      "plugin_version": "1.0.1",
       "spec_version": 2,
       "description": "Oh My Pi coding agent (@oh-my-pi/pi-coding-agent)",
       "download": "dist/omp.zip",
-      "digest": "447d05a89fdd49d3f2b2d06fe505aca4a75daf9daf4b7a429d7d115270bc45f2",
+      "digest": "806bc12e10de4d2aca2da58ea236fbc237efcda710b714fdee6946dd5c5cd094",
       "discover": {
         "config_paths": [
           "~/.omp/agent/mcp.json"
@@ -125,13 +1281,87 @@
       }
     },
     {
-      "id": "opencode",
-      "label": "OpenCode",
+      "id": "open-code-review",
+      "label": "Open Code Review",
       "plugin_version": "1.0.0",
       "spec_version": 2,
-      "description": null,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/open-code-review.zip",
+      "digest": "d90c14bc71918f32baed721924443493cde43839fa1d13e673480a4918df518e",
+      "discover": {
+        "config_dirs": [
+          "~/.opencodereview"
+        ],
+        "config_paths": [
+          "~/.opencodereview/config.json"
+        ]
+      }
+    },
+    {
+      "id": "openbot",
+      "label": "OpenBot",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/openbot.zip",
+      "digest": "a8f57000042621394c8cd5ba1486abd2dc81b79a3ce518842829acdf7c3212fe",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/OpenBot"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/OpenBot/openbot-custom-providers-v1.json"
+        ]
+      }
+    },
+    {
+      "id": "openchamber",
+      "label": "OpenChamber",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/openchamber.zip",
+      "digest": "17586a61fb0cd98df0e7dba37bee89e7c49e7b04b037e0a37bdead9bebfe974b",
+      "discover": {
+        "cli_commands": [
+          "openchamber"
+        ],
+        "config_dirs": [
+          "~/.config/openchamber"
+        ],
+        "config_paths": [
+          "~/.config/openchamber/preferences.json"
+        ]
+      }
+    },
+    {
+      "id": "openclaw",
+      "label": "OpenClaw",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/openclaw.zip",
+      "digest": "d7d2eb32f382df43112f01bff38907c349497bc34f312a75b8b31a06bfecc4f7",
+      "discover": {
+        "cli_commands": [
+          "openclaw"
+        ],
+        "config_dirs": [
+          "~/.openclaw"
+        ],
+        "config_paths": [
+          "~/.openclaw/openclaw.json"
+        ]
+      }
+    },
+    {
+      "id": "opencode",
+      "label": "OpenCode",
+      "plugin_version": "1.0.1",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/opencode.zip",
-      "digest": "0e3ca2095b72819c90efef7dc6e9b5766afb7d948b09e251827c9028364e4618",
+      "digest": "878d97f08ef5d63346f28588706834a49c51ace2c9a558289b4310631e4222d1",
       "discover": {
         "config_paths": [
           "~/.config/opencode/opencode.json",
@@ -143,16 +1373,126 @@
         "cli_commands": [
           "opencode"
         ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/opencode.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/opencode.svg"
+    },
+    {
+      "id": "openmausbot",
+      "label": "OpenMausBot",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/openmausbot.zip",
+      "digest": "44e246a1d03c31c53da15dba11aff3f828853ad41b5fd43f2a9928bc0cf96c4b",
+      "discover": {
+        "config_dirs": [
+          "~/.openmausbot"
+        ],
+        "config_paths": [
+          "~/.openmausbot/config.json"
+        ]
+      }
+    },
+    {
+      "id": "openpencil",
+      "label": "OpenPencil",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/openpencil.zip",
+      "digest": "cd9578fb1c5be2f0b8b135f5086f999a1bbb61e31438e40bfb8266e6b617a376",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/openpencil"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/openpencil/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "paimon",
+      "label": "Paimon",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/paimon.zip",
+      "digest": "82364e37b86be8a4b07ef9283b108810e821cda1636905344f1267cd8126f865",
+      "discover": {
+        "cli_commands": [
+          "paimon"
+        ],
+        "config_dirs": [
+          "~/.config/paimon"
+        ],
+        "config_paths": [
+          "~/.config/paimon/config.json"
+        ]
+      }
+    },
+    {
+      "id": "paseo",
+      "label": "Paseo",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/paseo.zip",
+      "digest": "9a46cdb13b2003b0cfb12bb750735a18ad1012e31109f1354da4fca9d16453f6",
+      "discover": {
+        "config_dirs": [
+          "~/.paseo"
+        ],
+        "config_paths": [
+          "~/.paseo/config.json"
+        ]
+      }
+    },
+    {
+      "id": "pencil",
+      "label": "Pencil",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/pencil.zip",
+      "digest": "3193f034a1b4005d6bb300e13f454109affae7da90f6c2ff1e56cf6bddae4c5d",
+      "discover": {
+        "config_dirs": [
+          "~/.pencil"
+        ],
+        "config_paths": [
+          "~/.pencil/models.json"
+        ]
+      }
+    },
+    {
+      "id": "penguin",
+      "label": "PenguinHarness",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/penguin.zip",
+      "digest": "893a745c45625ae9f7350f38a577c3025db165564994b748aa6a4d9616eed299",
+      "discover": {
+        "cli_commands": [
+          "penguin"
+        ],
+        "config_dirs": [
+          "~/.penguin"
+        ],
+        "config_paths": [
+          "~/.penguin/data/default_project/.project_config.toml"
+        ]
       }
     },
     {
       "id": "pi",
       "label": "Pi",
-      "plugin_version": "1.0.1",
+      "plugin_version": "1.0.2",
       "spec_version": 2,
       "description": "Pi coding agent with native MCP support (0.99+)",
       "download": "dist/pi.zip",
-      "digest": "152836666a62c8f81af12220909ef74cc08e9119401f7f3104c2bf8b77c0280f",
+      "digest": "e5d86d89cf740f48787c0ee0955c9b02b2c016a53f1890c98ce4ba536ec0dd23",
       "discover": {
         "config_paths": [
           "~/.pi/agent/mcp.json"
@@ -163,6 +1503,444 @@
         ],
         "cli_commands": [
           "pi"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/pi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/pi.svg"
+    },
+    {
+      "id": "prime-agent",
+      "label": "Prime Agent",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/prime-agent.zip",
+      "digest": "6e05e32300cb19e6e75b2ffdf9b85a4500cde5b149d11aa004f3edf23e3d1c00",
+      "discover": {
+        "cli_commands": [
+          "prime-agent"
+        ],
+        "config_dirs": [
+          "~/.prime/agent"
+        ],
+        "config_paths": [
+          "~/.prime/agent/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "qoder",
+      "label": "Qoder",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/qoder.zip",
+      "digest": "1e6e919183746ac7db7a15df1a83a72c5d7af43a0a35ba88d0e5f986f31e577f",
+      "discover": {
+        "cli_commands": [
+          "qodercli"
+        ],
+        "config_dirs": [
+          "~/.qoder"
+        ],
+        "config_paths": [
+          "~/.qoder/settings.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg"
+    },
+    {
+      "id": "qoder-cn",
+      "label": "Qoder CN",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/qoder-cn.zip",
+      "digest": "dec47dd9a06ac5e7640526d5581e5b40812fe685d244c8167a8785d6e19b5722",
+      "discover": {
+        "cli_commands": [
+          "qoderclicn"
+        ],
+        "config_dirs": [
+          "~/.qoder-cn"
+        ],
+        "config_paths": [
+          "~/.qoder-cn/settings.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg"
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/qwen.zip",
+      "digest": "b40c5212636045f5e96844507bfffa3b4d74060abbfb2e8b12e078465db514b7",
+      "discover": {
+        "cli_commands": [
+          "qwen"
+        ],
+        "config_dirs": [
+          "~/.qwen"
+        ],
+        "config_paths": [
+          "~/.qwen/settings.json"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.86.0 icons/qwen-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qwen-color.svg"
+    },
+    {
+      "id": "qwenpaw",
+      "label": "QwenPaw",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/qwenpaw.zip",
+      "digest": "8e778ab5871ce3f9e0fe2b3fb525d209108f67f0098feff5a43e524cbeb336c9",
+      "discover": {
+        "cli_commands": [
+          "qwenpaw"
+        ],
+        "config_dirs": [
+          "~/.qwenpaw"
+        ],
+        "config_paths": [
+          "~/.qwenpaw/workspaces/default/agent.json"
+        ]
+      }
+    },
+    {
+      "id": "raycast",
+      "label": "Raycast",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/raycast.zip",
+      "digest": "87fbd03d33b1c8d3d64d1435aad12e54ee3571a8b8074e3afcd6aff04140a754",
+      "discover": {
+        "config_dirs": [
+          "~/.config/raycast"
+        ],
+        "config_paths": [
+          "~/.config/raycast/ai/providers.yaml"
+        ]
+      }
+    },
+    {
+      "id": "reasonix",
+      "label": "Reasonix Studio",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/reasonix.zip",
+      "digest": "c8ff4f51d59529ff39e4fe58e7da36fd76ce25b6bd3d01f89679b15b719713f5",
+      "discover": {
+        "config_paths_macos": [
+          "/Applications/Reasonix Studio.app/Contents/Resources/app.asar",
+          "~/Applications/Reasonix Studio.app/Contents/Resources/app.asar"
+        ],
+        "cli_commands": [
+          "reasonix-studio",
+          "reasonix-studio-electron"
+        ]
+      }
+    },
+    {
+      "id": "shelley",
+      "label": "Shelley",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/shelley.zip",
+      "digest": "e30815a3b501914837a06abafedbc6e7ad8806edd7c2ba0a0398f252dca677a3",
+      "discover": {
+        "cli_commands": [
+          "shelley"
+        ],
+        "config_dirs": [
+          "~/.config/shelley"
+        ]
+      }
+    },
+    {
+      "id": "snow",
+      "label": "Snow CLI",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/snow.zip",
+      "digest": "2798fbf554d40ccb5f0d677696259c5ee7812cc8c8f29389b87c55f80ab141ed",
+      "discover": {
+        "config_dirs": [
+          "~/.snow"
+        ]
+      }
+    },
+    {
+      "id": "stepcode",
+      "label": "StepCode",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/stepcode.zip",
+      "digest": "7d6682e5187ffd9098bba10a5efa681d1230052c2655724b0bdfc40c1de9bcfe",
+      "discover": {
+        "config_dirs": [
+          "~/.stepcode"
+        ],
+        "config_paths": [
+          "~/.stepcode/config.toml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/stepfun.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/stepfun.svg"
+    },
+    {
+      "id": "t3code",
+      "label": "T3 Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/t3code.zip",
+      "digest": "745ba10bb6f058ccb6a4e493934b625bef5a4b99d5f60ba593db6ba577ce041e",
+      "discover": {
+        "config_dirs": [
+          "~/.t3"
+        ],
+        "config_paths": [
+          "~/.t3/userdata/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "tuanjie-cowork",
+      "label": "Tuanjie Cowork",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/tuanjie-cowork.zip",
+      "digest": "8636ec25b4d0532fa635cd0a8022ab1592ca3c669500ff3abf314411956b2e42",
+      "discover": {
+        "config_dirs": [
+          "~/.codely"
+        ],
+        "config_paths": [
+          "~/.codely/settings.json"
+        ]
+      }
+    },
+    {
+      "id": "vibe",
+      "label": "Mistral Vibe",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/vibe.zip",
+      "digest": "b66c93da7f59cce90b949ff64fb71bb545d565fef211b2a836e00cf2d55d10db",
+      "discover": {
+        "config_dirs": [
+          "~/.vibe"
+        ],
+        "config_paths": [
+          "~/.vibe/config.toml"
+        ]
+      },
+      "icon": "icon.svg",
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/mistral-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/mistral-color.svg"
+    },
+    {
+      "id": "vscode",
+      "label": "VS Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/vscode.zip",
+      "digest": "35d01954e0faf70f356ee0c72e2c5628182f7e127d552e8fb29436b16c6f9560",
+      "discover": {
+        "cli_commands": [
+          "code"
+        ],
+        "config_dirs_macos": [
+          "~/Library/Application Support/Code/User"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/Code/User/settings.json"
+        ],
+        "config_paths_linux": [
+          "~/.config/Code/User/settings.json"
+        ],
+        "config_dirs_linux": [
+          "~/.config/Code/User"
+        ]
+      }
+    },
+    {
+      "id": "vscode-insiders",
+      "label": "VS Code Insiders",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/vscode-insiders.zip",
+      "digest": "6ca450f7c2cf86eb0c4f7112cc066aa45ee110b7bbfddd69cd8a2a68484909dc",
+      "discover": {
+        "cli_commands": [
+          "code-insiders"
+        ],
+        "config_dirs_macos": [
+          "~/Library/Application Support/Code - Insiders/User"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/Code - Insiders/User/settings.json"
+        ],
+        "config_paths_linux": [
+          "~/.config/Code - Insiders/User/settings.json"
+        ],
+        "config_dirs_linux": [
+          "~/.config/Code - Insiders/User"
+        ]
+      }
+    },
+    {
+      "id": "vscodium",
+      "label": "VSCodium",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/vscodium.zip",
+      "digest": "176e7f95f8a3cff8088be05ce74af292dbf907c0dac3ab7089dd3702c112e0f8",
+      "discover": {
+        "cli_commands": [
+          "codium"
+        ],
+        "config_dirs_macos": [
+          "~/Library/Application Support/VSCodium/User"
+        ],
+        "config_paths_macos": [
+          "~/Library/Application Support/VSCodium/User/settings.json"
+        ],
+        "config_paths_linux": [
+          "~/.config/VSCodium/User/settings.json"
+        ],
+        "config_dirs_linux": [
+          "~/.config/VSCodium/User"
+        ]
+      }
+    },
+    {
+      "id": "workbuddy",
+      "label": "WorkBuddy",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/workbuddy.zip",
+      "digest": "5e39bbed09c54fc8ade5262b8bd5e2e805166263b9dbc6a0c13fc7c05ddc5a6c",
+      "discover": {
+        "config_dirs": [
+          "~/.workbuddy"
+        ],
+        "config_paths": [
+          "~/.workbuddy/models.json"
+        ],
+        "config_paths_macos": [
+          "/Applications/WorkBuddy.app/Contents/Info.plist",
+          "~/Applications/WorkBuddy.app/Contents/Info.plist"
+        ],
+        "config_dirs_macos": [
+          "/Applications/WorkBuddy.app",
+          "~/Applications/WorkBuddy.app"
+        ]
+      }
+    },
+    {
+      "id": "workbuddy-ai",
+      "label": "WorkBuddy AI",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "MCP configuration and HTTP gateway wiring.",
+      "download": "dist/workbuddy-ai.zip",
+      "digest": "9e093c6ab287136e2364e3f6ee562750e81170e647f5122d948f198e656286e3",
+      "discover": {
+        "config_dirs": [
+          "~/.workbuddy-ai"
+        ],
+        "config_paths": [
+          "~/.workbuddy-ai/models.json"
+        ],
+        "config_paths_macos": [
+          "/Applications/WorkBuddy AI.app/Contents/Info.plist",
+          "~/Applications/WorkBuddy AI.app/Contents/Info.plist"
+        ],
+        "config_dirs_macos": [
+          "/Applications/WorkBuddy AI.app",
+          "~/Applications/WorkBuddy AI.app"
+        ]
+      }
+    },
+    {
+      "id": "zcode",
+      "label": "ZCode",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/zcode.zip",
+      "digest": "5d7cbc537e9128ebfdedad3f19b8749720478f9b8316d996e62e8678ce79b736",
+      "discover": {
+        "config_dirs": [
+          "~/.zcode"
+        ],
+        "config_paths": [
+          "~/.zcode/v2/config.json"
+        ]
+      }
+    },
+    {
+      "id": "zed",
+      "label": "Zed",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/zed.zip",
+      "digest": "8d2d544652bd7b6ccb349b27cac41925bed6473de9f9c26f5d79b6d911615d0d",
+      "discover": {
+        "cli_commands": [
+          "zed"
+        ],
+        "config_dirs": [
+          "~/.config/zed"
+        ],
+        "config_paths": [
+          "~/.config/zed/settings.json"
+        ],
+        "config_paths_linux": [
+          "~/.config/zed/settings.json"
+        ],
+        "config_dirs_linux": [
+          "~/.config/zed"
+        ]
+      }
+    },
+    {
+      "id": "zoo-code",
+      "label": "Zoo Code",
+      "plugin_version": "1.0.0",
+      "spec_version": 2,
+      "description": "Discovery only; no MCP document is read or written.",
+      "download": "dist/zoo-code.zip",
+      "digest": "769395661ca4fc458fe203d776157ff97d4e7622f39d3ec3cdb82164999febaa",
+      "discover": {
+        "config_dirs_macos": [
+          "~/Library/Application Support/Code/User/globalStorage/zoocodeorganization.zoo-code"
+        ],
+        "config_dirs_linux": [
+          "~/.config/Code/User/globalStorage/zoocodeorganization.zoo-code"
+        ],
+        "config_dirs_windows": [
+          "~/AppData/Roaming/Code/User/globalStorage/zoocodeorganization.zoo-code"
         ]
       }
     }

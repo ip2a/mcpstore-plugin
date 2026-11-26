@@ -2,7 +2,7 @@
 id = "omp"
 label = "Oh My Pi"
 spec_version = 2
-plugin_version = "1.0.0"
+plugin_version = "1.0.1"
 description = "Oh My Pi coding agent (@oh-my-pi/pi-coding-agent)"
 
 [config]
@@ -15,6 +15,7 @@ supported_fields = ["type", "command", "args", "env", "url", "headers"]
 http = "url"
 
 [gateway]
+extra = { type = "http" }
 url_key = "url"
 
 [discover]

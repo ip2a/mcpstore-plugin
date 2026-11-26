@@ -1,0 +1,11 @@
+[plugin]
+id = "mimocode"
+label = "MiMo Code"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["mimo"]
+config_dirs = ["~/.config/mimocode"]
+config_paths = ["~/.config/mimocode/mimocode.json"]

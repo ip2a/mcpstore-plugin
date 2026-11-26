@@ -1,0 +1,23 @@
+[plugin]
+id = "grok-app"
+label = "Grok App"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/grok.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/grok.svg"
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/com.grokapp.grok-app"]
+config_paths_macos = ["~/Library/Application Support/com.grokapp.grok-app/agent-home/config.toml"]
+
+[config]
+paths = ["~/Library/Application Support/com.grokapp.grok-app/agent-home/config.toml", "~/.grok-app/agent-home/config.toml"]
+paths_linux = ["~/.local/share/grok-app/agent-home/config.toml", "~/.grok-app/agent-home/config.toml"]
+paths_windows = ["~/AppData/Roaming/grokapp/grok-app/data/agent-home/config.toml", "~/AppData/Roaming/grokapp/grok-app/agent-home/config.toml", "~/AppData/Roaming/grok-app/agent-home/config.toml"]
+format = "toml"
+servers_key = "mcp_servers"
+supported_fields = ["command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"

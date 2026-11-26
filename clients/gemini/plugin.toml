@@ -1,0 +1,22 @@
+[plugin]
+id = "gemini"
+label = "Gemini CLI"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/geminicli-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/geminicli-color.svg"
+
+[discover]
+cli_commands = ["gemini"]
+config_dirs = ["~/.gemini"]
+config_paths = ["~/.gemini/settings.json"]
+
+[config]
+paths = ["~/.gemini/settings.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["type", "httpUrl", "url", "headers", "command", "args", "env"]
+
+[gateway]
+url_key = "httpUrl"

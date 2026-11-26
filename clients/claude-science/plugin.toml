@@ -1,0 +1,14 @@
+[plugin]
+id = "claude-science"
+label = "Claude Science"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+
+[discover]
+cli_commands = ["claude-science"]
+config_paths = ["~/.local/bin/claude-science"]
+config_paths_windows = ["~/AppData/Local/Programs/ClaudeScience/claude-science.exe", "~/.local/bin/claude-science.exe"]
+config_paths_macos = ["/Applications/Claude Science.app/Contents/Resources/bin/claude-science", "~/Applications/Claude Science.app/Contents/Resources/bin/claude-science", "~/.local/bin/claude-science"]

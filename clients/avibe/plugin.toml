@@ -1,0 +1,10 @@
+[plugin]
+id = "avibe"
+label = "Avibe"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.avibe"]
+config_paths = ["~/.avibe/config/config.json"]

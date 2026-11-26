@@ -2,13 +2,16 @@
 id = "cursor"
 label = "Cursor"
 spec_version = 2
-plugin_version = "1.0.0"
+plugin_version = "1.0.1"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
 
 [config]
 format = "json"
 paths = ["~/.cursor/mcp.json"]
 servers_key = "mcpServers"
-supported_fields = ["command", "args", "env", "url", "headers"]
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
 
 [gateway]
 url_key = "url"

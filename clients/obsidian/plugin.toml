@@ -1,0 +1,10 @@
+[plugin]
+id = "obsidian"
+label = "Obsidian"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/obsidian"]
+config_paths_macos = ["~/Library/Application Support/obsidian/obsidian.json"]

@@ -1,0 +1,18 @@
+[plugin]
+id = "alma"
+label = "Alma"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/alma"]
+
+[config]
+paths = ["~/.config/alma/mcp.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["transport", "command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"

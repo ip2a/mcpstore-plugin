@@ -1,0 +1,22 @@
+[plugin]
+id = "crush"
+label = "Crush"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+cli_commands = ["crush"]
+config_dirs = ["~/.config/crush"]
+config_paths = ["~/.config/crush/crush.json"]
+
+[config]
+paths = ["~/.config/crush/crush.json"]
+paths_windows = ["~/AppData/Local/crush/crush.json"]
+format = "json"
+servers_key = "mcp"
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"
+extra = { type = "http" }

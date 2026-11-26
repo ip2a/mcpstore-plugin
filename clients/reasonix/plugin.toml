@@ -1,0 +1,10 @@
+[plugin]
+id = "reasonix"
+label = "Reasonix Studio"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_paths_macos = ["/Applications/Reasonix Studio.app/Contents/Resources/app.asar", "~/Applications/Reasonix Studio.app/Contents/Resources/app.asar"]
+cli_commands = ["reasonix-studio", "reasonix-studio-electron"]

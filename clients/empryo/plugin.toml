@@ -1,0 +1,11 @@
+[plugin]
+id = "empryo"
+label = "Empryo"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["empryo"]
+config_dirs = ["~/.empryo"]
+config_paths = ["~/.empryo/config.json"]

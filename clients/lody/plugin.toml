@@ -1,0 +1,13 @@
+[plugin]
+id = "lody"
+label = "Lody"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_paths = ["~/.lody/workspace-catalog.json", "~/.lody-oss/workspace-catalog.json"]
+config_dirs = ["~/.lody/loro-repo", "~/.lody/agent-binaries", "~/.lody/code-collab-v2", "~/.lody-oss/loro-repo", "~/.lody-oss/agent-binaries", "~/.lody-oss/code-collab-v2"]
+config_dirs_macos = ["~/.lody/loro-repo", "~/.lody/agent-binaries", "~/.lody/code-collab-v2", "~/.lody-oss/loro-repo", "~/.lody-oss/agent-binaries", "~/.lody-oss/code-collab-v2", "~/Library/Application Support/Lody", "~/Library/Application Support/Lody OSS", "~/Library/Application Support/Lody Nightly"]
+config_dirs_linux = ["~/.lody/loro-repo", "~/.lody/agent-binaries", "~/.lody/code-collab-v2", "~/.lody-oss/loro-repo", "~/.lody-oss/agent-binaries", "~/.lody-oss/code-collab-v2", "~/.config/Lody", "~/.config/Lody OSS", "~/.config/Lody Nightly"]
+config_dirs_windows = ["~/.lody/loro-repo", "~/.lody/agent-binaries", "~/.lody/code-collab-v2", "~/.lody-oss/loro-repo", "~/.lody-oss/agent-binaries", "~/.lody-oss/code-collab-v2", "~/AppData/Roaming/Lody", "~/AppData/Roaming/Lody OSS", "~/AppData/Roaming/Lody Nightly"]

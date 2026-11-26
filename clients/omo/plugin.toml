@@ -1,0 +1,20 @@
+[plugin]
+id = "omo"
+label = "OmO"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+cli_commands = ["omo"]
+config_dirs = ["~/.omo/agent"]
+config_paths = ["~/.omo/agent/settings.json"]
+
+[config]
+paths = ["~/.omo/agent/mcp.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"

@@ -1,0 +1,10 @@
+[plugin]
+id = "nowledge-mem"
+label = "Nowledge Mem"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/co.nowledge.mem.desktop"]
+config_paths_macos = ["~/Library/Application Support/co.nowledge.mem.desktop/remote_llm.json"]

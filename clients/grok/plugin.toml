@@ -1,0 +1,21 @@
+[plugin]
+id = "grok"
+label = "Grok Build"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/xai.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/xai.svg"
+
+[discover]
+config_dirs = ["~/.grok"]
+config_paths = ["~/.grok/config.toml"]
+
+[config]
+paths = ["~/.grok/config.toml"]
+format = "toml"
+servers_key = "mcp_servers"
+supported_fields = ["command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"

@@ -1,0 +1,13 @@
+[plugin]
+id = "zed"
+label = "Zed"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["zed"]
+config_dirs = ["~/.config/zed"]
+config_paths = ["~/.config/zed/settings.json"]
+config_paths_linux = ["~/.config/zed/settings.json"]
+config_dirs_linux = ["~/.config/zed"]

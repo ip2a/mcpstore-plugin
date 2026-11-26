@@ -1,0 +1,11 @@
+[plugin]
+id = "penguin"
+label = "PenguinHarness"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["penguin"]
+config_dirs = ["~/.penguin"]
+config_paths = ["~/.penguin/data/default_project/.project_config.toml"]

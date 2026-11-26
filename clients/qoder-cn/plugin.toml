@@ -1,0 +1,26 @@
+[plugin]
+id = "qoder-cn"
+label = "Qoder CN"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg"
+
+[discover]
+cli_commands = ["qoderclicn"]
+config_dirs = ["~/.qoder-cn"]
+config_paths = ["~/.qoder-cn/settings.json"]
+
+[config]
+paths = ["~/.qoder-cn/settings.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+
+[config.type_map]
+"http" = "url"
+
+[gateway]
+url_key = "url"
+extra = { type = "http" }

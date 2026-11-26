@@ -1,0 +1,11 @@
+[plugin]
+id = "aside"
+label = "Aside"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["aside"]
+config_dirs = ["~/.aside"]
+config_paths = ["~/.aside/u/0/settings.json"]

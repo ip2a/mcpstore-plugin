@@ -6,16 +6,7 @@ The official plugin source for [MCPStore](https://github.com/ip2a/mcpstore): one
 
 ## Available Plugins
 
-See [`clients/`](clients/):
-
-- **Claude Code** (`claude`) — Anthropic's Claude Code CLI
-- **Codex** (`codex`) — Codex agent (TOML config)
-- **Cursor** (`cursor`) — Cursor IDE
-- **OpenCode** (`opencode`) — OpenCode with array command syntax
-- **Pi** (`pi`) — Pi coding agent with native MCP
-- **Oh My Pi** (`omp`) — Oh My Pi variant
-- **Droid** (`droid`) — Factory Droid CLI (`~/.factory/mcp.json`, typed like Claude Code)
-- **Kimi Code** (`kimi`) — Kimi Code CLI (`~/.kimi-code/mcp.json` or legacy `~/.kimi/mcp.json`, `transport` on url entries)
+The initial v2 market covers **all 93 static built-in Agent clients in Magpie v0.1.4801**. See the [per-client capability table](COVERAGE.md) or the [machine-readable catalog](index.json). An entry can be installed and recognized without having a writable MCP configuration. Dynamic profiles and community add-ons are not part of this roster.
 
 ## How the daemon consumes this repository
 

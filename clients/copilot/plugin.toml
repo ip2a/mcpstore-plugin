@@ -1,0 +1,28 @@
+[plugin]
+id = "copilot"
+label = "Copilot CLI"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg"
+
+[discover]
+cli_commands = ["copilot"]
+config_dirs = ["~/.copilot"]
+config_paths = ["~/.copilot/settings.json"]
+
+[config]
+paths = ["~/.copilot/mcp-config.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["type", "command", "args", "env", "url", "headers", "tools"]
+
+[config.type_map]
+"local" = "command"
+"http" = "url"
+"sse" = "url"
+
+[gateway]
+url_key = "url"
+extra = { type = "http", tools = ["*"] }

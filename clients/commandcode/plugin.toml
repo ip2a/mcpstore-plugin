@@ -1,0 +1,21 @@
+[plugin]
+id = "commandcode"
+label = "Command Code"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+cli_commands = ["command-code"]
+config_dirs = ["~/.commandcode"]
+config_paths = ["~/.commandcode/settings.json"]
+
+[config]
+paths = ["~/.commandcode/mcp.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["transport", "enabled", "command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"
+extra = { transport = "http", enabled = true }

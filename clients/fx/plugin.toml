@@ -1,0 +1,9 @@
+[plugin]
+id = "fx"
+label = "fx"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_paths = ["~/.fx/settings.json"]

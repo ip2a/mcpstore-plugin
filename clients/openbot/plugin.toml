@@ -1,0 +1,10 @@
+[plugin]
+id = "openbot"
+label = "OpenBot"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/OpenBot"]
+config_paths_macos = ["~/Library/Application Support/OpenBot/openbot-custom-providers-v1.json"]

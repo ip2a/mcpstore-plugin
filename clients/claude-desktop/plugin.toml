@@ -1,0 +1,20 @@
+[plugin]
+id = "claude-desktop"
+label = "Claude Desktop"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration import; no HTTP gateway wiring."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/Claude"]
+config_paths_macos = ["~/Library/Application Support/Claude/claude_desktop_config.json"]
+
+[config]
+paths = ["~/Library/Application Support/Claude/claude_desktop_config.json"]
+paths_linux = ["~/.config/Claude/claude_desktop_config.json"]
+paths_windows = ["~/AppData/Roaming/Claude/claude_desktop_config.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["command", "args", "env"]

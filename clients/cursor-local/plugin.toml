@@ -1,0 +1,11 @@
+[plugin]
+id = "cursor-local"
+label = "Cursor Private Inference"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
+
+[discover]
+config_paths_macos = ["/Applications/Cursor Private Inference.app/Contents/Resources/app/product.json", "~/Applications/Cursor Private Inference.app/Contents/Resources/app/product.json"]

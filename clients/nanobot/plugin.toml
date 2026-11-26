@@ -1,0 +1,10 @@
+[plugin]
+id = "nanobot"
+label = "nanobot"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.nanobot"]
+config_paths = ["~/.nanobot/config.json"]

@@ -1,0 +1,11 @@
+[plugin]
+id = "openchamber"
+label = "OpenChamber"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["openchamber"]
+config_dirs = ["~/.config/openchamber"]
+config_paths = ["~/.config/openchamber/preferences.json"]

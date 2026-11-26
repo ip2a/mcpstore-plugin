@@ -1,4 +1,6 @@
-# Verification notes — Agent official plugin source v1 first batch
+# Verification notes
+
+For the 93-client v2 release, see [COVERAGE.md](COVERAGE.md). The sections below record the earlier eight-client pilot only.
 
 Maintainer-side evidence for the plugin manifests in `clients/`. Nothing here
 ships in the packages (`generate-index.py` zips `clients/<id>/` only); it is

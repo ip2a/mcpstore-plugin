@@ -1,0 +1,11 @@
+[plugin]
+id = "prime-agent"
+label = "Prime Agent"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["prime-agent"]
+config_dirs = ["~/.prime/agent"]
+config_paths = ["~/.prime/agent/settings.json"]

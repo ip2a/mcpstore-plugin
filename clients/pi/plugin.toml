@@ -2,8 +2,10 @@
 id = "pi"
 label = "Pi"
 spec_version = 2
-plugin_version = "1.0.1"
+plugin_version = "1.0.2"
 description = "Pi coding agent with native MCP support (0.99+)"
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/pi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/pi.svg"
 
 [config]
 format = "json"

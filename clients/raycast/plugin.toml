@@ -1,0 +1,10 @@
+[plugin]
+id = "raycast"
+label = "Raycast"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.config/raycast"]
+config_paths = ["~/.config/raycast/ai/providers.yaml"]

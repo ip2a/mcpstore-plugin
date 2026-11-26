@@ -1,0 +1,20 @@
+[plugin]
+id = "agy"
+label = "Antigravity CLI"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+cli_commands = ["agy"]
+config_dirs = ["~/.gemini/antigravity-cli"]
+config_paths = ["~/.gemini/antigravity-cli/settings.json"]
+
+[config]
+paths = ["~/.gemini/config/mcp_config.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["type", "serverUrl", "url", "headers", "command", "args", "env"]
+
+[gateway]
+url_key = "serverUrl"

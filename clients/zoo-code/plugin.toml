@@ -1,0 +1,11 @@
+[plugin]
+id = "zoo-code"
+label = "Zoo Code"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs_macos = ["~/Library/Application Support/Code/User/globalStorage/zoocodeorganization.zoo-code"]
+config_dirs_linux = ["~/.config/Code/User/globalStorage/zoocodeorganization.zoo-code"]
+config_dirs_windows = ["~/AppData/Roaming/Code/User/globalStorage/zoocodeorganization.zoo-code"]

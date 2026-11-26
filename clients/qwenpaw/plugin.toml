@@ -1,0 +1,11 @@
+[plugin]
+id = "qwenpaw"
+label = "QwenPaw"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["qwenpaw"]
+config_dirs = ["~/.qwenpaw"]
+config_paths = ["~/.qwenpaw/workspaces/default/agent.json"]

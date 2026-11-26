@@ -1,0 +1,10 @@
+[plugin]
+id = "liveagent"
+label = "LiveAgent"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.liveagent"]
+config_paths = ["~/.liveagent/config.json"]

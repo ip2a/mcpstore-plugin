@@ -1,0 +1,22 @@
+[plugin]
+id = "workbuddy"
+label = "WorkBuddy"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "MCP configuration and HTTP gateway wiring."
+
+[discover]
+config_dirs = ["~/.workbuddy"]
+config_paths = ["~/.workbuddy/models.json"]
+config_paths_macos = ["/Applications/WorkBuddy.app/Contents/Info.plist", "~/Applications/WorkBuddy.app/Contents/Info.plist"]
+config_dirs_macos = ["/Applications/WorkBuddy.app", "~/Applications/WorkBuddy.app"]
+
+[config]
+paths = ["~/.workbuddy/mcp.json"]
+format = "json"
+servers_key = "mcpServers"
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+
+[gateway]
+url_key = "url"
+extra = { type = "http" }

@@ -1,0 +1,10 @@
+[plugin]
+id = "kirocrew"
+label = "Kiro Crew"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+config_dirs = ["~/.kiro/crew"]
+config_paths = ["~/.kiro/crew/config.json"]

@@ -1,0 +1,14 @@
+[plugin]
+id = "ds-bot"
+label = "DS Bot"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+icon = "icon.svg"
+icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg"
+
+[discover]
+config_dirs = ["~/.ds-bot"]
+config_paths = ["~/.ds-bot/profiles/ds-bot/cordis.patch.yml"]
+config_paths_macos = ["/Applications/DS Bot.app/Contents/Info.plist", "~/Applications/DS Bot.app/Contents/Info.plist"]
+config_dirs_macos = ["/Applications/DS Bot.app", "~/Applications/DS Bot.app"]

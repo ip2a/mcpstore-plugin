@@ -1,0 +1,13 @@
+[plugin]
+id = "vscode-insiders"
+label = "VS Code Insiders"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["code-insiders"]
+config_dirs_macos = ["~/Library/Application Support/Code - Insiders/User"]
+config_paths_macos = ["~/Library/Application Support/Code - Insiders/User/settings.json"]
+config_paths_linux = ["~/.config/Code - Insiders/User/settings.json"]
+config_dirs_linux = ["~/.config/Code - Insiders/User"]

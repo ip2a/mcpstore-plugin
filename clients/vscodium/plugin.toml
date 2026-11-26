@@ -1,0 +1,13 @@
+[plugin]
+id = "vscodium"
+label = "VSCodium"
+spec_version = 2
+plugin_version = "1.0.0"
+description = "Discovery only; no MCP document is read or written."
+
+[discover]
+cli_commands = ["codium"]
+config_dirs_macos = ["~/Library/Application Support/VSCodium/User"]
+config_paths_macos = ["~/Library/Application Support/VSCodium/User/settings.json"]
+config_paths_linux = ["~/.config/VSCodium/User/settings.json"]
+config_dirs_linux = ["~/.config/VSCodium/User"]
