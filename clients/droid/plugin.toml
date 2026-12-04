@@ -1,26 +1,37 @@
 [plugin]
 id = "droid"
 label = "Droid"
-spec_version = 2
-plugin_version = "1.0.1"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "Factory Droid CLI. User-wide MCP servers live in ~/.factory/mcp.json under mcpServers, typed stdio/http/sse like Claude Code (docs.factory.ai/cli/configuration/mcp, verified against magpie v0.1.4757 internal/library/targets.go)."
-
-[config]
-format = "json"
-paths = ["~/.factory/mcp.json"]
-servers_key = "mcpServers"
-supported_fields = ["type", "command", "args", "env", "url", "headers"]
-
-[config.type_map]
-stdio = "command"
-http = "url"
-sse = "url"
-
-[gateway]
-url_key = "url"
-extra = { type = "http" }
 
 [discover]
 config_paths = ["~/.factory/mcp.json"]
 config_dirs = ["~/.factory"]
 cli_commands = ["droid"]
+
+[[documents]]
+id = "user"
+format = "json"
+candidates = ["~/.factory/mcp.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+[import_profiles.default.type_map]
+stdio = "command"
+http = "url"
+sse = "url"
+
+[gateway_profiles.default]
+url_key = "url"
+extra = { type = "http" }

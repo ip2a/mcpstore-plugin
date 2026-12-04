@@ -1,30 +1,41 @@
 [plugin]
 id = "opencode"
 label = "OpenCode"
-spec_version = 2
-plugin_version = "1.0.1"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/opencode.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/opencode.svg"
-
-[config]
-format = "json"
-paths = ["~/.config/opencode/opencode.json", "~/.opencode.json"]
-servers_key = "mcp"
-supported_fields = ["type", "command", "url", "headers", "enabled", "environment"]
-command_shape = "array"
-env_key = "environment"
-reject_disabled = true
-
-[config.type_map]
-local = "command"
-remote = "url"
-
-[gateway]
-url_key = "url"
-extra = { type = "remote", enabled = true }
 
 [discover]
 config_paths = ["~/.config/opencode/opencode.json", "~/.opencode.json"]
 config_dirs = ["~/.config/opencode"]
 cli_commands = ["opencode"]
+
+[[documents]]
+id = "user"
+format = "json"
+candidates = ["~/.config/opencode/opencode.json", "~/.opencode.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcp"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
+supported_fields = ["type", "command", "url", "headers", "enabled", "environment"]
+command_shape = "array"
+env_key = "environment"
+reject_disabled = true
+[import_profiles.default.type_map]
+local = "command"
+remote = "url"
+
+[gateway_profiles.default]
+url_key = "url"
+extra = { type = "remote", enabled = true }

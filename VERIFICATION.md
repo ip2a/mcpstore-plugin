@@ -1,6 +1,6 @@
 # Verification notes
 
-For the 93-client v2 release, see [COVERAGE.md](COVERAGE.md). The sections below record the earlier eight-client pilot only.
+For the 93-client catalog, see [COVERAGE.md](COVERAGE.md). The sections below record the earlier eight-client pilot only.
 
 Maintainer-side evidence for the plugin manifests in `clients/`. Nothing here
 ships in the packages (`generate-index.py` zips `clients/<id>/` only); it is
@@ -61,9 +61,14 @@ embedding a brand guess.
 ## Existing six
 
 claude, codex, cursor, omp, opencode, pi keep their detection and config
-facts; protocol v2 renames `[gateway_entry]` to `[gateway]`, makes the
-writable document an explicit `[config] paths` declaration, and requires
-`spec_version = 2`.
+facts; protocol v3 rewrites the single writable `[config] paths +
+servers_key` declaration into `[[documents]]` + `[[documents.locators]]`
+(one locator per entry table, with explicit scope and access) and requires
+`spec_version = 3`. Claude additionally enumerates `projects.*.mcpServers`
+read-only and the per-workspace `.mcp.json`; Cursor additionally enumerates
+the per-workspace `.cursor/mcp.json` read-only. Import and gateway shapes
+are unchanged, moved into named `[import_profiles.default]` and
+`[gateway_profiles.default]` rules referenced by the writable locator.
 
 ## Reproduce
 

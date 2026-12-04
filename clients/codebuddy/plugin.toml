@@ -1,8 +1,8 @@
 [plugin]
 id = "codebuddy"
 label = "CodeBuddy"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codebuddy-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codebuddy-color.svg"
@@ -12,12 +12,24 @@ cli_commands = ["codebuddy"]
 config_dirs = ["~/.codebuddy"]
 config_paths = ["~/.codebuddy/models.json"]
 
-[config]
-paths = ["~/.codebuddy/.mcp.json", "~/.codebuddy/mcp.json", "~/.codebuddy.json"]
+[[documents]]
+id = "user"
 format = "json"
-servers_key = "mcpServers"
+candidates = ["~/.codebuddy/.mcp.json", "~/.codebuddy/mcp.json", "~/.codebuddy.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
 supported_fields = ["type", "command", "args", "env", "url", "headers"]
 
-[gateway]
+[gateway_profiles.default]
 url_key = "url"
 extra = { type = "http" }

@@ -1,8 +1,8 @@
 [plugin]
 id = "newmax"
 label = "NewMax"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "Discovery only; no MCP document is read or written."
 
 [discover]

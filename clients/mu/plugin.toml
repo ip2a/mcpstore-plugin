@@ -1,24 +1,35 @@
 [plugin]
 id = "mu"
 label = "mu"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration and HTTP gateway wiring."
 
 [discover]
 config_dirs = ["~/.mu/agent"]
 config_paths = ["~/.mu/agent/settings.json"]
 
-[config]
-paths = ["~/.mu/agent/mcp.json"]
+[[documents]]
+id = "user"
 format = "json"
-servers_key = "mcpServers"
-supported_fields = ["type", "command", "args", "env", "url", "headers", "enabled", "timeout", "exposure", "toolExposure"]
+candidates = ["~/.mu/agent/mcp.json"]
 
-[config.type_map]
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
+supported_fields = ["type", "command", "args", "env", "url", "headers", "enabled", "timeout", "exposure", "toolExposure"]
+[import_profiles.default.type_map]
 "stdio" = "command"
 "http" = "url"
 "streamable-http" = "url"
 
-[gateway]
+[gateway_profiles.default]
 url_key = "url"

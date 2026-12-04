@@ -1,28 +1,39 @@
 [plugin]
 id = "pi"
 label = "Pi"
-spec_version = 2
-plugin_version = "1.0.2"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "Pi coding agent with native MCP support (0.99+)"
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/pi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/pi.svg"
-
-[config]
-format = "json"
-paths = ["~/.pi/agent/mcp.json"]
-servers_key = "mcpServers"
-supported_fields = ["type", "command", "args", "env", "url", "headers", "enabled"]
-reject_disabled = true
-
-[config.type_map]
-stdio = "command"
-http = "url"
-"streamable-http" = "url"
-
-[gateway]
-url_key = "url"
 
 [discover]
 config_paths = ["~/.pi/agent/mcp.json"]
 config_dirs = ["~/.pi/agent", "~/.pi"]
 cli_commands = ["pi"]
+
+[[documents]]
+id = "user"
+format = "json"
+candidates = ["~/.pi/agent/mcp.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
+supported_fields = ["type", "command", "args", "env", "url", "headers", "enabled"]
+reject_disabled = true
+[import_profiles.default.type_map]
+stdio = "command"
+http = "url"
+"streamable-http" = "url"
+
+[gateway_profiles.default]
+url_key = "url"

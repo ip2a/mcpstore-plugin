@@ -1,8 +1,8 @@
 [plugin]
 id = "claude-desktop"
 label = "Claude Desktop"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration import; no HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
@@ -11,10 +11,21 @@ icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-stat
 config_dirs_macos = ["~/Library/Application Support/Claude"]
 config_paths_macos = ["~/Library/Application Support/Claude/claude_desktop_config.json"]
 
-[config]
-paths = ["~/Library/Application Support/Claude/claude_desktop_config.json"]
-paths_linux = ["~/.config/Claude/claude_desktop_config.json"]
-paths_windows = ["~/AppData/Roaming/Claude/claude_desktop_config.json"]
+[[documents]]
+id = "user"
 format = "json"
-servers_key = "mcpServers"
+candidates = ["~/Library/Application Support/Claude/claude_desktop_config.json"]
+candidates_linux = ["~/.config/Claude/claude_desktop_config.json"]
+candidates_windows = ["~/AppData/Roaming/Claude/claude_desktop_config.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+
+[import_profiles.default]
 supported_fields = ["command", "args", "env"]

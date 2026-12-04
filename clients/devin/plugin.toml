@@ -1,8 +1,8 @@
 [plugin]
 id = "devin"
 label = "Devin"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/devin.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/devin.svg"
@@ -12,13 +12,25 @@ cli_commands = ["devin"]
 config_dirs = ["~/.config/devin"]
 config_paths = ["~/.config/devin/config.json"]
 
-[config]
-paths = ["~/.config/devin/mcp_config.json"]
-paths_windows = ["~/AppData/Roaming/devin/mcp_config.json"]
+[[documents]]
+id = "user"
 format = "json"
-servers_key = "mcpServers"
+candidates = ["~/.config/devin/mcp_config.json"]
+candidates_windows = ["~/AppData/Roaming/devin/mcp_config.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
 supported_fields = ["transport", "type", "command", "args", "env", "url", "headers"]
 
-[gateway]
+[gateway_profiles.default]
 url_key = "url"
 extra = { transport = "http" }

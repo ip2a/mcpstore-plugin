@@ -1,9 +1,9 @@
 # Contributing to the Agent market
 
-Edit the authoritative `clients/<id>/plugin.toml`. Use [the v2 specification](README.md) and [the catalog](COVERAGE.md) to find a similar client. Cite the upstream path and format when adding or changing capabilities.
+Edit the authoritative `clients/<id>/plugin.toml`. Use [the v3 specification](README.md) and [the catalog](COVERAGE.md) to find a similar client. Cite the upstream path and format when adding or changing capabilities.
 
 - `[discover]` identifies the specific Agent; a shared editor directory or a colliding command is not enough. Detection must not modify files or launch a client.
-- Declare `[config]` only for a native MCP document the consumer can parse. A directory, a model settings file, and a writable MCP document are not interchangeable. Declare `[gateway]` only if the client accepts the generated HTTP entry.
+- Declare a `[[documents]]` entry only for a native MCP document the consumer can parse, one entry per coexisting file — a candidates group is an ordered fallback for ONE logical document (e.g. Kimi's new-then-legacy `mcp.json`), while files that are read simultaneously live in separate documents. A directory, a model settings file, and a writable MCP document are not interchangeable. Scope each locator honestly (`user` / `project_local` / `project_shared`): declare `read_write` and creation flags only for positions you verified are writable, and keep read-only enumeration read-only. Reference an `[import_profiles]` / `[gateway_profiles]` rule only if the client accepts the mapped import or the generated HTTP entry.
 - For icons, include `icon`, `icon_source`, and the applicable license notice in the package. Omit the icon when redistribution rights are unclear.
 - Bump `plugin_version` when changing an existing package. Keep discovery limitations and capability notes in [COVERAGE.md](COVERAGE.md) up to date.
 

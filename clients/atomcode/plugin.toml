@@ -1,8 +1,8 @@
 [plugin]
 id = "atomcode"
 label = "AtomCode"
-spec_version = 2
-plugin_version = "1.0.0"
+spec_version = 3
+plugin_version = "2.0.0"
 description = "MCP configuration and HTTP gateway wiring."
 
 [discover]
@@ -10,15 +10,26 @@ cli_commands = ["atomcode"]
 config_dirs = ["~/.atomcode"]
 config_paths = ["~/.atomcode/config.toml"]
 
-[config]
-paths = ["~/.atomcode/mcp.json"]
+[[documents]]
+id = "user"
 format = "json"
-servers_key = "mcpServers"
-supported_fields = ["type", "command", "args", "env", "url", "headers"]
+candidates = ["~/.atomcode/mcp.json"]
 
-[config.type_map]
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_write"
+  create_file = true
+  create_container = true
+  import_profile = "default"
+  gateway_profile = "default"
+
+[import_profiles.default]
+supported_fields = ["type", "command", "args", "env", "url", "headers"]
+[import_profiles.default.type_map]
 "http" = "url"
 
-[gateway]
+[gateway_profiles.default]
 url_key = "url"
 extra = { type = "http" }
