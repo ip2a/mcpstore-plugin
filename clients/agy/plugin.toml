@@ -2,7 +2,7 @@
 id = "agy"
 label = "Antigravity CLI"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.1.0"
 description = "MCP configuration and HTTP gateway wiring."
 
 [discover]
@@ -24,6 +24,17 @@ candidates = ["~/.gemini/config/mcp_config.json"]
   create_container = true
   import_profile = "default"
   gateway_profile = "default"
+
+[[documents]]
+id = "workspace"
+format = "json"
+workspace_file = ".agents/mcp_config.json"
+
+  [[documents.locators]]
+  id = "workspace"
+  table = ["mcpServers"]
+  scope = "project_shared"
+  access = "read_only"
 
 [import_profiles.default]
 supported_fields = ["type", "serverUrl", "url", "headers", "command", "args", "env"]

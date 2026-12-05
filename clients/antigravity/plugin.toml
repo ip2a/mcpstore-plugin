@@ -2,9 +2,31 @@
 id = "antigravity"
 label = "Antigravity"
 spec_version = 3
-plugin_version = "2.0.0"
-description = "Discovery only; no MCP document is read or written."
+plugin_version = "2.1.0"
+description = "Read user and workspace MCP definitions shared with Antigravity CLI."
 
 [discover]
 config_dirs = ["~/.antigravity"]
 config_paths = ["~/.antigravity/settings.json"]
+
+[[documents]]
+id = "user"
+format = "json"
+candidates = ["~/.gemini/config/mcp_config.json"]
+
+  [[documents.locators]]
+  id = "user"
+  table = ["mcpServers"]
+  scope = "user"
+  access = "read_only"
+
+[[documents]]
+id = "workspace"
+format = "json"
+workspace_file = ".agents/mcp_config.json"
+
+  [[documents.locators]]
+  id = "workspace"
+  table = ["mcpServers"]
+  scope = "project_shared"
+  access = "read_only"

@@ -4,11 +4,11 @@
     {
       "id": "agy",
       "label": "Antigravity CLI",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.1.0",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/agy.zip",
-      "digest": "2e2e4d151b123c79527a876559785916a0c0e7a878fcceac955a3c9772e3a626",
+      "digest": "b4995e4de13f7d2c2555552a531406230c6819e91fd0fbe027e9d67fe22754b3",
       "discover": {
         "cli_commands": [
           "agy"
@@ -154,11 +154,11 @@
     {
       "id": "antigravity",
       "label": "Antigravity",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.1.0",
       "spec_version": 3,
-      "description": "Discovery only; no MCP document is read or written.",
+      "description": "Read user and workspace MCP definitions shared with Antigravity CLI.",
       "download": "dist/antigravity.zip",
-      "digest": "da03f41beeed91d29d11d18526fe66ef6a58551fb3d5fd8c40934ed6a69e23ee",
+      "digest": "3d84757a8f901f4acf201ad9d71137da625a2bd7189ec323ec36e16bcc6d4b16",
       "discover": {
         "config_dirs": [
           "~/.antigravity"
@@ -391,11 +391,11 @@
     {
       "id": "codex",
       "label": "Codex",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.1.0",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/codex.zip",
-      "digest": "9d81396684fd7f118ddc8668490c9faabeb06368d054d302277a51409fb3cd18",
+      "digest": "05f273b1cc7adac6c29fa9de2bd128a7660df146275e083632644edb7d7313f1",
       "discover": {
         "config_paths": [
           "~/.codex/config.toml"

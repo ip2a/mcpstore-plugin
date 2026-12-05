@@ -84,3 +84,9 @@ byte-identical. Verify with `scripts/generate-index.py --check`.
 Then serve the repo root over HTTP and point an isolated mcpstore HOME's
 `config.toml [plugins].market_url` at it; install validates each manifest
 through the app's own `ManifestSetup::from_toml`.
+
+### Project and shared-source inventory (content version 2.1.0)
+
+Antigravity App and CLI declare the user `~/.gemini/config/mcp_config.json` and the selected root’s `.agents/mcp_config.json`. Only the CLI user locator authorizes writes. This release covers the fixed canonical workspace path. Ancestor search and compatibility-directory precedence require separate discovery semantics. [Google Antigravity discovery](https://antigravity.google/docs/customization-discovery)
+
+Codex declares the user and selected project `.codex/config.toml` files independently. Project inventory reports configured entries on disk. Codex applies its own trust decision before loading the project layer. [OpenAI Codex configuration](https://developers.openai.com/codex/config-basic/)
