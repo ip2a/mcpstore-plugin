@@ -2,7 +2,7 @@
 id = "omp"
 label = "Oh My Pi"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "Oh My Pi coding agent (@oh-my-pi/pi-coding-agent)"
 
 [discover]
@@ -19,7 +19,6 @@ candidates = ["~/.omp/agent/mcp.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"

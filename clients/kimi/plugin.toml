@@ -2,7 +2,7 @@
 id = "kimi"
 label = "Kimi Code"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "Kimi Code CLI (Moonshot AI). MCP servers are the mcp.json in its folder — ~/.kimi-code for the 2.x TypeScript CLI, ~/.kimi for the legacy Python kimi-cli — read alike by both: a url entry carries transport http/sse, a command entry needs none (verified against magpie v0.1.4757 internal/library/targets.go, internal/agent/kimi.go)."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/kimi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/kimi.svg"
@@ -21,7 +21,6 @@ candidates = ["~/.kimi-code/mcp.json", "~/.kimi/mcp.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"

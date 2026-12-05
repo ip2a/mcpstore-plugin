@@ -2,7 +2,7 @@
 id = "mu"
 label = "mu"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "MCP configuration and HTTP gateway wiring."
 
 [discover]
@@ -18,7 +18,6 @@ candidates = ["~/.mu/agent/mcp.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"

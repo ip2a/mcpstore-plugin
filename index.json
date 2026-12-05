@@ -4,11 +4,11 @@
     {
       "id": "agy",
       "label": "Antigravity CLI",
-      "plugin_version": "2.1.0",
+      "plugin_version": "2.1.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/agy.zip",
-      "digest": "b4995e4de13f7d2c2555552a531406230c6819e91fd0fbe027e9d67fe22754b3",
+      "digest": "c296d6c9362d1eee044671124eef0c83dd8a3e79adc948aeb3b6db472d1c8dc0",
       "discover": {
         "cli_commands": [
           "agy"
@@ -120,11 +120,11 @@
     {
       "id": "alma",
       "label": "Alma",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/alma.zip",
-      "digest": "381e08a6563fe956e7060f0e23821d4b29ff33e96928afed1e7f0a52053ed1e7",
+      "digest": "d4b86b7b6f80358ec06cf9f0a206ae7324526a270e573f7182fca10471944200",
       "discover": {
         "config_dirs_macos": [
           "~/Library/Application Support/alma"
@@ -154,11 +154,11 @@
     {
       "id": "antigravity",
       "label": "Antigravity",
-      "plugin_version": "2.1.0",
+      "plugin_version": "2.1.1",
       "spec_version": 3,
       "description": "Read user and workspace MCP definitions shared with Antigravity CLI.",
       "download": "dist/antigravity.zip",
-      "digest": "3d84757a8f901f4acf201ad9d71137da625a2bd7189ec323ec36e16bcc6d4b16",
+      "digest": "02a94b5bbf2dcbb27547d3d463fe1987a2bed98f42ad4f9679faa86b01de686a",
       "discover": {
         "config_dirs": [
           "~/.antigravity"
@@ -211,11 +211,11 @@
     {
       "id": "atomcode",
       "label": "AtomCode",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/atomcode.zip",
-      "digest": "99431c578561714d30b6f564c1bee496650693f8e233c0ab2df16830edc7e184",
+      "digest": "b0646988da3f8e8db1a6dc00d371dfd238cdc1ae1984fd8d43e8844400b68da9",
       "discover": {
         "cli_commands": [
           "atomcode"
@@ -279,11 +279,11 @@
     {
       "id": "claude",
       "label": "Claude Code",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/claude.zip",
-      "digest": "c0aa3e388e917528bbd01cd5ab75248b0798502bd9a78d2e79e2b7b56666d3b2",
+      "digest": "d33dc76373c57d9590bab9f5e13d650e5abf0799880893a3f02d0c12c67a48ee",
       "discover": {
         "config_paths": [
           "~/.claude.json"
@@ -302,11 +302,11 @@
     {
       "id": "claude-desktop",
       "label": "Claude Desktop",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration import; no HTTP gateway wiring.",
       "download": "dist/claude-desktop.zip",
-      "digest": "9a1cba1efdec8a55695b00cf30763234a4d951bb47e022d88c6004132ee861ae",
+      "digest": "333db0b5a9b6c6a958db50d2a726a7b4e74196b47f2400807649fda030e18ead",
       "discover": {
         "config_dirs_macos": [
           "~/Library/Application Support/Claude"
@@ -374,11 +374,11 @@
     {
       "id": "codebuddy",
       "label": "CodeBuddy",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/codebuddy.zip",
-      "digest": "f755e41a4caa55d65a4352b7a29713e8896f40df0e8618f2646a2ae86b90c46e",
+      "digest": "36707ad662a6f9bb7ee8ef88939613f1cde613073c7c3e7283795d608866b7e4",
       "discover": {
         "cli_commands": [
           "codebuddy"
@@ -397,11 +397,11 @@
     {
       "id": "codex",
       "label": "Codex",
-      "plugin_version": "2.1.0",
+      "plugin_version": "2.1.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/codex.zip",
-      "digest": "05f273b1cc7adac6c29fa9de2bd128a7660df146275e083632644edb7d7313f1",
+      "digest": "22a835ea9fcac8d084b2948760d433211420dd697074465b26c7ee17077a264c",
       "discover": {
         "config_paths": [
           "~/.codex/config.toml"
@@ -420,11 +420,11 @@
     {
       "id": "commandcode",
       "label": "Command Code",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/commandcode.zip",
-      "digest": "3c8a3347a80124cd270f1a756ed2b3a0fff1c65ccf980e1ea605b1162f64b825",
+      "digest": "501209bd5246d178c290e74a99cad6d7797f7bde929eb6d6bd27999f332eec5f",
       "discover": {
         "cli_commands": [
           "command-code"
@@ -440,11 +440,11 @@
     {
       "id": "copilot",
       "label": "Copilot CLI",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/copilot.zip",
-      "digest": "ac2dca1bd56be393f680af073bb83cd31b6c0f3453176d5286b546b599044b1b",
+      "digest": "761e97f55a24f56a9f6d71f5aff0c4af7db81d44078c33e4f843b9f3aa3dccf4",
       "discover": {
         "cli_commands": [
           "copilot"
@@ -548,11 +548,11 @@
     {
       "id": "crush",
       "label": "Crush",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/crush.zip",
-      "digest": "57df533bedc179c0a540e1e7f16a7138e722f26ab658260b83c4954b763931c9",
+      "digest": "15a239523c4ea360fa1229457c77885a6c52386bad61cb5425252dd82817e38b",
       "discover": {
         "cli_commands": [
           "crush"
@@ -568,11 +568,11 @@
     {
       "id": "cursor",
       "label": "Cursor",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/cursor.zip",
-      "digest": "0084b2661b352df2b1f8da9df7b3539df10704d8956760844c8ee2f149295005",
+      "digest": "41c764dd5c48beb08b85b19c67c4acdf8d32c2896b71ed0fc7c2721cb713705f",
       "discover": {
         "config_paths": [
           "~/.cursor/mcp.json"
@@ -629,11 +629,11 @@
     {
       "id": "devin",
       "label": "Devin",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/devin.zip",
-      "digest": "f7d17c9a29e11a7a07fa555a4dbd575739e73e03b15b254647fb569503af32d5",
+      "digest": "c984a63b795980f4d8efd6d239c241b57a521e65d1a7cd8df3f9da073e8f80a9",
       "discover": {
         "cli_commands": [
           "devin"
@@ -669,11 +669,11 @@
     {
       "id": "droid",
       "label": "Droid",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "Factory Droid CLI. User-wide MCP servers live in ~/.factory/mcp.json under mcpServers, typed stdio/http/sse like Claude Code (docs.factory.ai/cli/configuration/mcp, verified against magpie v0.1.4757 internal/library/targets.go).",
       "download": "dist/droid.zip",
-      "digest": "f4f25a5081f3fc2192b70a4606115907a432df6f4325b28e5b6de64cf326177f",
+      "digest": "cf9c814a2d62a643ca2ce9d303d8bd33295d5556c19c49fd1a09a345cc380e95",
       "discover": {
         "config_paths": [
           "~/.factory/mcp.json"
@@ -771,11 +771,11 @@
     {
       "id": "gemini",
       "label": "Gemini CLI",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/gemini.zip",
-      "digest": "4529979b48709ca29b06452bfd4b3812ecca09d6e128397a0eff7630edb015db",
+      "digest": "d3927a401d1ff6ada467ad3a85f87392e8fa11f579e3c08aaf6ac990d5120797",
       "discover": {
         "cli_commands": [
           "gemini"
@@ -814,11 +814,11 @@
     {
       "id": "grok",
       "label": "Grok Build",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/grok.zip",
-      "digest": "067c5fa6b6d14330ccc1f8fb8ab217008c9e2e8563c502a71e42fc5b120fedc6",
+      "digest": "a933ed2cdc431b6fe972cf7c838e0e4e24e82e5c47e7767f292258de20d20468",
       "discover": {
         "config_dirs": [
           "~/.grok"
@@ -834,11 +834,11 @@
     {
       "id": "grok-app",
       "label": "Grok App",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/grok-app.zip",
-      "digest": "a31f2dac61d243c51cb1a49d02870689fbf613c31ed16d9bc83ffce53e6404a1",
+      "digest": "208f000880847764ec98f8da63031e14fd8ca573b1634274be69835a8dc61ea5",
       "discover": {
         "config_dirs_macos": [
           "~/Library/Application Support/com.grokapp.grok-app"
@@ -911,11 +911,11 @@
     {
       "id": "kigi",
       "label": "Kigi",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/kigi.zip",
-      "digest": "10a91a4279779de7589ce0eb9e143478caa8b186ff1f23cd3e14ec24ab342d31",
+      "digest": "e2a985cac396acb3bad14193bf15dfaccff532782d17312b926cf3710841aea0",
       "discover": {
         "config_dirs": [
           "~/.kigi"
@@ -928,11 +928,11 @@
     {
       "id": "kimi",
       "label": "Kimi Code",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "Kimi Code CLI (Moonshot AI). MCP servers are the mcp.json in its folder — ~/.kimi-code for the 2.x TypeScript CLI, ~/.kimi for the legacy Python kimi-cli — read alike by both: a url entry carries transport http/sse, a command entry needs none (verified against magpie v0.1.4757 internal/library/targets.go, internal/agent/kimi.go).",
       "download": "dist/kimi.zip",
-      "digest": "f805f5352af3756e6d2aa98607821d319ca0698108303afd9560b6bf6ecba255",
+      "digest": "4a2d50618bb02a1d3a31a86588fa92cddc3012cf80b0f2859e9ee8638895f887",
       "discover": {
         "config_paths": [
           "~/.kimi-code/mcp.json",
@@ -1160,11 +1160,11 @@
     {
       "id": "mu",
       "label": "mu",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/mu.zip",
-      "digest": "6d5c2386f9fba0a75d9aa45462abe4501a3c40cd45537ca189a158d4606f1ef8",
+      "digest": "adf2e2ee6fcb1950030d80f6d1e91f12f5147c68615f1bb9d9aa4fa115ceca98",
       "discover": {
         "config_dirs": [
           "~/.mu/agent"
@@ -1262,11 +1262,11 @@
     {
       "id": "omo",
       "label": "OmO",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/omo.zip",
-      "digest": "8cf2f445ae1f6194e25b40b5c76bc1c79c71aea11e0133c6a92410464f574722",
+      "digest": "cca273b63ff4e73cb53afd9e8486b88e4d9a8c43fda2d8f49a240d8e9a521140",
       "discover": {
         "cli_commands": [
           "omo"
@@ -1282,11 +1282,11 @@
     {
       "id": "omp",
       "label": "Oh My Pi",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "Oh My Pi coding agent (@oh-my-pi/pi-coding-agent)",
       "download": "dist/omp.zip",
-      "digest": "88d8dda0a74ca753e39f06d1f4e590732697b6113170e5e73b05a03aef4eb729",
+      "digest": "86fe47e181cb2e3672ffbd39bbf3f207132610ec04330336df31d5b3501f8c5c",
       "discover": {
         "config_paths": [
           "~/.omp/agent/mcp.json"
@@ -1377,11 +1377,11 @@
     {
       "id": "opencode",
       "label": "OpenCode",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/opencode.zip",
-      "digest": "61bed34963ae8b270fc20b74a0d3513054bde7ff80b42903327879cdef34a117",
+      "digest": "3b9261969a80ae74f05d28980687fada5e68b22b014c193c90abf74132c60625",
       "discover": {
         "config_paths": [
           "~/.config/opencode/opencode.json",
@@ -1509,11 +1509,11 @@
     {
       "id": "pi",
       "label": "Pi",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "Pi coding agent with native MCP support (0.99+)",
       "download": "dist/pi.zip",
-      "digest": "8eebf54ea6b9b3564e7859d3408132529c360c0cdb3b5826ab03b6eac99d42b1",
+      "digest": "76306d8b338d736ab426f7778e2252fb06a8dbe18686e77f6df0fcaf86e3a74f",
       "discover": {
         "config_paths": [
           "~/.pi/agent/mcp.json"
@@ -1553,11 +1553,11 @@
     {
       "id": "qoder",
       "label": "Qoder",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/qoder.zip",
-      "digest": "cc237921627a37d2d4fe9b74d1ac37c483d0d472700272054592ba38f9e8c7ab",
+      "digest": "e0ddbb312f73e3ce1951047a90ae18852518fd47546bcfb2637b7f0d0a05eeef",
       "discover": {
         "cli_commands": [
           "qodercli"
@@ -1576,11 +1576,11 @@
     {
       "id": "qoder-cn",
       "label": "Qoder CN",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/qoder-cn.zip",
-      "digest": "f72a36518e4c8d01c612a7cc2bafdca354af1d1ee3d6e8e088775e6372378c21",
+      "digest": "27739238f8c2e745adaedbe63aca801e94d658346c7603a8297eb71be994223c",
       "discover": {
         "cli_commands": [
           "qoderclicn"
@@ -1861,11 +1861,11 @@
     {
       "id": "workbuddy",
       "label": "WorkBuddy",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/workbuddy.zip",
-      "digest": "f4b8dc573d67da4e7d29769731807f50d9d34557c99b11e6ed094cfa0488f761",
+      "digest": "0ee9a748277832e0ab4136121091a5d5d8704c1bc15eb904d46b1ac602da0be3",
       "discover": {
         "config_dirs": [
           "~/.workbuddy"
@@ -1886,11 +1886,11 @@
     {
       "id": "workbuddy-ai",
       "label": "WorkBuddy AI",
-      "plugin_version": "2.0.0",
+      "plugin_version": "2.0.1",
       "spec_version": 3,
       "description": "MCP configuration and HTTP gateway wiring.",
       "download": "dist/workbuddy-ai.zip",
-      "digest": "8779a991ba4f742b0edc048075c4e5cb4059aa28af91e60573107632ba497772",
+      "digest": "8378f795b823e1ddf6668774ccdad262b6077012762ad1e44bcaa2469ac0d9e9",
       "discover": {
         "config_dirs": [
           "~/.workbuddy-ai"

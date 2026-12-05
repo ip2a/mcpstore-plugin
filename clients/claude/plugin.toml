@@ -2,7 +2,7 @@
 id = "claude"
 label = "Claude Code"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claudecode-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claudecode-color.svg"
@@ -23,19 +23,17 @@ candidates = ["~/.claude.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"
   gateway_profile = "default"
 
-  # Enumerate every project's private table; the captured key is the literal
+  # Every project's private table; the captured key is the literal
   # project path stored in the file, even if the directory no longer exists.
   [[documents.locators]]
   id = "project_local"
   table = ["projects", { capture = "project" }, "mcpServers"]
   scope = "project_local"
-  access = "read_only"
 
 # Per-workspace shared config: one instance per selected workspace root.
 [[documents]]
@@ -47,7 +45,6 @@ workspace_file = ".mcp.json"
   id = "shared"
   table = ["mcpServers"]
   scope = "project_shared"
-  access = "read_only"
 
 [import_profiles.default]
 supported_fields = ["type", "command", "args", "env", "url", "headers"]

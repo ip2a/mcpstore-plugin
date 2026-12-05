@@ -2,7 +2,7 @@
 id = "codex"
 label = "Codex"
 spec_version = 3
-plugin_version = "2.1.0"
+plugin_version = "2.1.1"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codex-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codex-color.svg"
@@ -21,7 +21,6 @@ candidates = ["~/.codex/config.toml"]
   id = "user"
   table = ["mcp_servers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"
@@ -36,7 +35,6 @@ workspace_file = ".codex/config.toml"
   id = "workspace"
   table = ["mcp_servers"]
   scope = "project_shared"
-  access = "read_only"
 
 [import_profiles.default]
 supported_fields = ["command", "args", "env", "url", "headers"]

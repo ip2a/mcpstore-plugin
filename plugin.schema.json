@@ -109,7 +109,7 @@
     },
     "documents": {
       "type": "array",
-      "description": "MCP documents the engine may enumerate, and through locators read or write. Absent or empty means detect-only. Coexisting files are separate documents; one candidates group yields at most one instance",
+      "description": "MCP document positions the host may enumerate and edit at their declared table addresses. Absent or empty means detect-only. Coexisting files are separate documents; one candidates group yields at most one instance",
       "items": {
         "type": "object",
         "required": ["id", "format", "locators"],
@@ -196,12 +196,6 @@
                   "type": "string",
                   "enum": ["user", "project_local", "project_shared"],
                   "description": "Identity of each resolved instance: user-level; project-local (bound to captured keys); project-shared (bound to the document's workspace root)"
-                },
-                "access": {
-                  "type": "string",
-                  "enum": ["read_only", "read_write"],
-                  "default": "read_only",
-                  "description": "read_write allows managed add/edit/delete on this table; read_only only enumerates"
                 },
                 "create_file": {
                   "type": "boolean",

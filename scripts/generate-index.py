@@ -153,9 +153,6 @@ def validate_manifest(client_dir: Path, manifest: dict) -> dict:
                 fail(f"{at}: only project_local locators may capture keys")
             if scope == "project_shared" and not has_workspace:
                 fail(f"{at}: scope project_shared requires a workspace_file document")
-            writable = locator.get("access", "read_only") == "read_write"
-            if not writable and (locator.get("create_file") or locator.get("create_container")):
-                fail(f"{at}: creation flags need access = \"read_write\"")
             for ref, profiles, kind in (
                 (locator.get("import_profile"), import_profiles, "import_profiles"),
                 (locator.get("gateway_profile"), gateway_profiles, "gateway_profiles"),

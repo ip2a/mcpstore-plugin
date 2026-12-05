@@ -2,7 +2,7 @@
 id = "antigravity"
 label = "Antigravity"
 spec_version = 3
-plugin_version = "2.1.0"
+plugin_version = "2.1.1"
 description = "Read user and workspace MCP definitions shared with Antigravity CLI."
 
 [discover]
@@ -18,7 +18,6 @@ candidates = ["~/.gemini/config/mcp_config.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_only"
 
 [[documents]]
 id = "workspace"
@@ -29,4 +28,3 @@ workspace_file = ".agents/mcp_config.json"
   id = "workspace"
   table = ["mcpServers"]
   scope = "project_shared"
-  access = "read_only"

@@ -2,7 +2,7 @@
 id = "cursor"
 label = "Cursor"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
@@ -21,14 +21,13 @@ candidates = ["~/.cursor/mcp.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"
   gateway_profile = "default"
 
 # Per-workspace project config (https://cursor.com/guides/coding-agent-mcp):
-# one instance per selected workspace root, read-only in this release.
+# one instance per selected workspace root.
 [[documents]]
 id = "workspace"
 format = "json"
@@ -38,7 +37,6 @@ workspace_file = ".cursor/mcp.json"
   id = "workspace"
   table = ["mcpServers"]
   scope = "project_shared"
-  access = "read_only"
 
 [import_profiles.default]
 supported_fields = ["type", "command", "args", "env", "url", "headers"]

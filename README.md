@@ -61,11 +61,10 @@ A candidates group yields at most one document instance; files that coexist must
 
 ### `[[documents.locators]]` (at least one per document)
 
-One entry per name-to-entry table inside the document. Every entry the engine reports is attributable to a locator, with its scope and permissions.
+One entry per name-to-entry table inside the document. Every entry the engine reports is attributable to a locator, with its scope and source path.
 
 - **`table`** (array, required): Path segments from the document root to the entry table. A segment is a literal key string, or a capture `{ capture = "project" }` that traverses one level of object members. An empty array means the root itself is the table. Literal matching only — a string `*` matches a literal `*` key.
 - **`scope`** (string, required): `"user"` (user-level), `"project_local"` (one instance per captured key; requires exactly one capture segment), or `"project_shared"` (one instance per workspace root; requires a `workspace_file` document).
-- **`access`** (string, default `"read_only"`): `"read_write"` allows managed add/edit/delete on this table; `"read_only"` only enumerates.
 - **`create_file`** (boolean, default `false`): On explicit add, create the missing document file (first candidate, or the workspace path).
 - **`create_container`** (boolean, default `false`): On explicit add, create missing literal containers along `table`. Never creates captured keys.
 - **`import_profile`** (string, optional): Named `[import_profiles]` rule applied when entries from this locator are imported.
@@ -104,7 +103,7 @@ Detection evidence — where this client leaves traces. Deliberately separate fr
 2. **Unknown fields are errors**: typos fail loudly; old v2 section names (`[config]`, `[gateway]`, `servers_key`) are rejected.
 3. **Path rules**: document `candidates` and `[discover]` paths must start with `~` or be absolute; `workspace_file` must be relative to the workspace root.
 4. **Icon provenance**: `icon` and `icon_source` are all-or-nothing; the file must exist in the plugin folder.
-5. **Locator binding**: `project_local` requires a capture segment in `table`; only `project_local` may capture; `project_shared` requires a `workspace_file` document; a read-only locator cannot declare creation flags; every `import_profile`/`gateway_profile` reference must resolve; document ids are unique per plugin, locator ids per document.
+5. **Locator binding**: `project_local` requires a capture segment in `table`; only `project_local` may capture; `project_shared` requires a `workspace_file` document; every `import_profile`/`gateway_profile` reference must resolve; document ids are unique per plugin, locator ids per document.
 6. **Fail loud**: malformed manifests, missing icon files, duplicate ids, and incompatible `spec_version` all produce named errors. Plugins never silently fail.
 
 ## Example: Claude Code (one file, two scopes; plus a shared workspace file)
@@ -119,18 +118,15 @@ candidates = ["~/.claude.json"]
   id = "user"
   table = ["mcpServers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"
   gateway_profile = "default"
 
-  # Read-only enumeration of every project's private table in the same file
   [[documents.locators]]
   id = "project_local"
   table = ["projects", { capture = "project" }, "mcpServers"]
   scope = "project_local"
-  access = "read_only"
 
 [[documents]]
 id = "shared"
@@ -141,7 +137,6 @@ workspace_file = ".mcp.json"
   id = "shared"
   table = ["mcpServers"]
   scope = "project_shared"
-  access = "read_only"
 ```
 
 `~/.claude.json` holds the user-level table and, under `projects`, one `mcpServers` table per project (Claude Code local scope). The two locators read one file snapshot but authorize differently: the user table is writable, project tables enumerate only in this release. `.mcp.json` in a workspace root is a separate coexisting document, one instance per selected root. See `clients/claude/plugin.toml` for the full manifest.

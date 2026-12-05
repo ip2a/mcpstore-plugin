@@ -2,7 +2,7 @@
 id = "grok"
 label = "Grok Build"
 spec_version = 3
-plugin_version = "2.0.0"
+plugin_version = "2.0.1"
 description = "MCP configuration and HTTP gateway wiring."
 icon = "icon.svg"
 icon_source = "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/xai.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/xai.svg"
@@ -20,7 +20,6 @@ candidates = ["~/.grok/config.toml"]
   id = "user"
   table = ["mcp_servers"]
   scope = "user"
-  access = "read_write"
   create_file = true
   create_container = true
   import_profile = "default"
