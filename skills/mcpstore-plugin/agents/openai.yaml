@@ -1,4 +1,0 @@
-interface:
-  display_name: "MCPStore Plugin"
-  short_description: "v3 client plugin authoring and release"
-  default_prompt: "Use $mcpstore-plugin to add a new client plugin to the catalog."
