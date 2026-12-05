@@ -223,6 +223,7 @@ def build_index() -> dict:
         if plugin.get("icon") is not None:
             entry["icon"] = plugin["icon"]
             entry["icon_source"] = plugin["icon_source"]
+            entry["icon_url"] = f"clients/{plugin['id']}/{plugin['icon']}"
         plugins.append(entry)
     return {"spec_version": 3, "plugins": plugins}
 

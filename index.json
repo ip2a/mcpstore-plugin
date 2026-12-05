@@ -259,7 +259,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cherrystudio-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cherrystudio-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cherrystudio-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cherrystudio-color.svg",
+      "icon_url": "clients/cherrystudio/icon.svg"
     },
     {
       "id": "cindy",
@@ -295,7 +296,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claudecode-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claudecode-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claudecode-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claudecode-color.svg",
+      "icon_url": "clients/claude/icon.svg"
     },
     {
       "id": "claude-desktop",
@@ -314,7 +316,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg",
+      "icon_url": "clients/claude-desktop/icon.svg"
     },
     {
       "id": "claude-science",
@@ -342,7 +345,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/claude-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/claude-color.svg",
+      "icon_url": "clients/claude-science/icon.svg"
     },
     {
       "id": "cline",
@@ -364,7 +368,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cline.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cline.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cline.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cline.svg",
+      "icon_url": "clients/cline/icon.svg"
     },
     {
       "id": "codebuddy",
@@ -386,7 +391,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codebuddy-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codebuddy-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codebuddy-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codebuddy-color.svg",
+      "icon_url": "clients/codebuddy/icon.svg"
     },
     {
       "id": "codex",
@@ -408,7 +414,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codex-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codex-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/codex-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/codex-color.svg",
+      "icon_url": "clients/codex/icon.svg"
     },
     {
       "id": "commandcode",
@@ -450,7 +457,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg",
+      "icon_url": "clients/copilot/icon.svg"
     },
     {
       "id": "copilot-jetbrains",
@@ -517,7 +525,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/githubcopilot.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/githubcopilot.svg",
+      "icon_url": "clients/copilot-jetbrains/icon.svg"
     },
     {
       "id": "craft-agents",
@@ -576,7 +585,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg",
+      "icon_url": "clients/cursor/icon.svg"
     },
     {
       "id": "cursor-local",
@@ -593,7 +603,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/cursor.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/cursor.svg",
+      "icon_url": "clients/cursor-local/icon.svg"
     },
     {
       "id": "deveco",
@@ -635,7 +646,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/devin.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/devin.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/devin.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/devin.svg",
+      "icon_url": "clients/devin/icon.svg"
     },
     {
       "id": "dim",
@@ -699,7 +711,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg",
+      "icon_url": "clients/ds-bot/icon.svg"
     },
     {
       "id": "dsh",
@@ -718,7 +731,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/deepseek-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/deepseek-color.svg",
+      "icon_url": "clients/dsh/icon.svg"
     },
     {
       "id": "empryo",
@@ -774,7 +788,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/geminicli-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/geminicli-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/geminicli-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/geminicli-color.svg",
+      "icon_url": "clients/gemini/icon.svg"
     },
     {
       "id": "goose",
@@ -793,7 +808,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/goose.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/goose.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/goose.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/goose.svg",
+      "icon_url": "clients/goose/icon.svg"
     },
     {
       "id": "grok",
@@ -812,7 +828,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/xai.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/xai.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/xai.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/xai.svg",
+      "icon_url": "clients/grok/icon.svg"
     },
     {
       "id": "grok-app",
@@ -831,7 +848,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/grok.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/grok.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/grok.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/grok.svg",
+      "icon_url": "clients/grok-app/icon.svg"
     },
     {
       "id": "hanako",
@@ -929,7 +947,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/kimi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/kimi.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/kimi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/kimi.svg",
+      "icon_url": "clients/kimi/icon.svg"
     },
     {
       "id": "kirocrew",
@@ -1078,7 +1097,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/minimax-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/minimax-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/minimax-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/minimax-color.svg",
+      "icon_url": "clients/minimax-code/icon.svg"
     },
     {
       "id": "miniq",
@@ -1375,7 +1395,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/opencode.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/opencode.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/opencode.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/opencode.svg",
+      "icon_url": "clients/opencode/icon.svg"
     },
     {
       "id": "openmausbot",
@@ -1506,7 +1527,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/pi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/pi.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/pi.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/pi.svg",
+      "icon_url": "clients/pi/icon.svg"
     },
     {
       "id": "prime-agent",
@@ -1548,7 +1570,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg",
+      "icon_url": "clients/qoder/icon.svg"
     },
     {
       "id": "qoder-cn",
@@ -1570,7 +1593,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/qoder.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qoder.svg",
+      "icon_url": "clients/qoder-cn/icon.svg"
     },
     {
       "id": "qwen",
@@ -1592,7 +1616,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.86.0 icons/qwen-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qwen-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.86.0 icons/qwen-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/qwen-color.svg",
+      "icon_url": "clients/qwen/icon.svg"
     },
     {
       "id": "qwenpaw",
@@ -1698,7 +1723,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/stepfun.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/stepfun.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/stepfun.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/stepfun.svg",
+      "icon_url": "clients/stepcode/icon.svg"
     },
     {
       "id": "t3code",
@@ -1751,7 +1777,8 @@
         ]
       },
       "icon": "icon.svg",
-      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/mistral-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/mistral-color.svg"
+      "icon_source": "https://github.com/lobehub/lobe-icons (MIT) - @lobehub/icons-static-svg@1.106.0 icons/mistral-color.svg; via yetone/magpie v0.1.4801 internal/gui/assets/icons/mistral-color.svg",
+      "icon_url": "clients/vibe/icon.svg"
     },
     {
       "id": "vscode",
